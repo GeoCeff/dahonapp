@@ -38,11 +38,11 @@ const kinds = {
 // id is a DOI, or "pmid:" for older papers without one.
 const plants = [
   {
-    id: "akapulko", name: "Akapulko", latin: "Senna alata", also: "Cassia alata, ringworm bush, acapulco",
+    id: "akapulko", name: ["Candle bush", "Akapulko", "Akapulko"], latin: "Senna alata", also: "Cassia alata, ringworm bush, acapulco",
     tier: "review", topics: ["skin"],
     use: ["Traditionally used on the skin for ringworm and other fungal problems.", "Nakaugaliang gamitin sa balat para sa buni at iba pang impeksiyon sa balat na dulot ng fungus.", "Naandang gamiton sa panit alang sa bugon ug uban pang impeksiyon nga gikan sa fungus."],
     studies: [
-      ["review", 2020, "Tababa et al., Acta Medica Philippina", "10.47895/amp.v54i1.1099", ["7 randomized trials on skin fungus. Akapulko lotion or cream compared with standard antifungal creams.", "7 randomized trial sa halamang-singaw sa balat. Losyon o cream na akapulko kumpara sa karaniwang antifungal.", "7 ka randomized trial sa fungus sa panit. Losyon o cream nga akapulko gitandi sa naandang antifungal."], ["Cure rates were similar to the standard creams.", "Halos pareho ang dami ng gumaling sa karaniwang cream.", "Halos pareho ang gidaghanon sa naayo sa naandang cream."], ["For the lotion the certainty was low. The studies used prepared products, not raw leaves.", "Mababa ang katiyakan para sa losyon. Gawang produkto ang ginamit, hindi hilaw na dahon.", "Ubos ang kasigurohan para sa losyon. Hinimong produkto ang gigamit, dili hilaw nga dahon."]],
+      ["review", 2020, "Tababa et al., Acta Medica Philippina", "10.47895/amp.v54i1.1099", ["7 randomized trials on skin fungus. Candle bush lotion or cream compared with standard antifungal creams.", "7 randomized trial sa halamang-singaw sa balat. Losyon o cream na akapulko kumpara sa karaniwang antifungal.", "7 ka randomized trial sa fungus sa panit. Losyon o cream nga akapulko gitandi sa naandang antifungal."], ["Cure rates were similar to the standard creams.", "Halos pareho ang dami ng gumaling sa karaniwang cream.", "Halos pareho ang gidaghanon sa naayo sa naandang cream."], ["For the lotion the certainty was low. The studies used prepared products, not raw leaves.", "Mababa ang katiyakan para sa losyon. Gawang produkto ang ginamit, hindi hilaw na dahon.", "Ubos ang kasigurohan para sa losyon. Hinimong produkto ang gigamit, dili hilaw nga dahon."]],
       ["before", 2020, "Eusebio-Alpapara et al., Mycoses", "10.1111/myc.13159",
         ["20 patients with tinea imbricata in a T’boli community. A leaf decoction prepared by the community, used on the skin for four weeks.", "20 pasyenteng may tinea imbricata sa isang komunidad ng T’boli. Pinakuluang dahong inihanda ng komunidad, ginamit sa balat nang apat na linggo.", "20 ka pasyente nga may tinea imbricata sa usa ka komunidad sa T’boli. Pinabukalang dahon nga giandam sa komunidad, gigamit sa panit sulod sa upat ka semana."],
         ["Most reported less itching. Four in ten had a negative fungal test afterward.", "Karamihan ay nagsabing nabawasan ang kati. Apat sa bawat sampu ang negatibo na sa pagsusuri ng fungus pagkatapos.", "Kadaghanan niingon nga mikunhod ang katol. Upat sa matag napulo ang negatibo na sa fungus pagkahuman."],
@@ -59,7 +59,7 @@ const plants = [
     shots: [["leaf", "Nativeplants garden, CC BY-SA 4.0, Wikimedia Commons"], ["whole", "Semako64, CC BY-SA 4.0, Wikimedia Commons"]],
   },
   {
-    id: "ampalaya", name: "Ampalaya", latin: "Momordica charantia", also: "bitter melon, bitter gourd, paliya",
+    id: "ampalaya", name: ["Bitter melon", "Ampalaya", "Ampalaya"], latin: "Momordica charantia", also: "bitter melon, bitter gourd, paliya",
     tier: "review", topics: ["sugar"],
     use: ["A common vegetable. Also traditionally used by people with diabetes.", "Karaniwang gulay. Nakaugalian ding gamitin ng may diyabetis.", "Komon nga utanon. Naandan pod nga gamiton sa mga may diabetes."],
     studies: [
@@ -85,7 +85,7 @@ const plants = [
     shots: [["flower", "Fahim Shahriyar Rifat, CC BY-SA 4.0, Wikimedia Commons"], ["ripe", "Balaram Mahalder, CC BY-SA 3.0, Wikimedia Commons"]],
   },
   {
-    id: "bawang", name: "Bawang", latin: "Allium sativum", also: "garlic, ahos",
+    id: "bawang", name: ["Garlic", "Bawang", "Bawang"], latin: "Allium sativum", also: "garlic, ahos",
     tier: "review", topics: ["heart", "cough"],
     use: ["Everyday cooking ingredient. Traditionally linked with cholesterol.", "Pang-araw-araw na sangkap sa pagluluto. Iniuugnay sa kolesterol ayon sa nakaugalian.", "Adlaw-adlaw nga lamas sa pagluto. Naandang gilambigit sa kolesterol."],
     studies: [
@@ -107,7 +107,7 @@ const plants = [
     shots: [["leaf", "Fastily, CC BY-SA 3.0, Wikimedia Commons"], ["clove", "Ayotte, Gilles, 1948-, CC BY-SA 4.0, Wikimedia Commons"]],
   },
   {
-    id: "bayabas", name: "Bayabas", latin: "Psidium guajava", also: "guava, bayawas",
+    id: "bayabas", name: ["Guava", "Bayabas", "Bayabas"], latin: "Psidium guajava", also: "guava, bayawas",
     tier: "trial", topics: ["skin", "mouth", "stomach"],
     use: ["The leaves are traditionally used for washing wounds, for swollen gums and for baths.", "Nakaugaliang gamitin ang dahon sa paghuhugas ng sugat, sa namamagang gilagid at sa pagligo.", "Naandang gamiton ang dahon sa paghugas sa samad, sa hubag nga lagos ug sa pagkaligo."],
     studies: [
@@ -128,15 +128,15 @@ const plants = [
     shots: [["flower", "Joydeep, CC BY-SA 3.0, Wikimedia Commons"], ["fruit", "Kristof Zyskowski & Yulia Bereshpolova, CC BY 2.0, Wikimedia Commons"]],
   },
   {
-    id: "lagundi", name: "Lagundi", latin: "Vitex negundo", also: "five-leaved chaste tree, dangla",
+    id: "lagundi", name: ["Five-leaved chaste tree", "Lagundi", "Lagundi"], latin: "Vitex negundo", also: "five-leaved chaste tree, dangla",
     tier: "review", topics: ["cough"],
     use: ["The leaves are traditionally used for cough.", "Nakaugaliang gamitin ang dahon para sa ubo.", "Naandang gamiton ang dahon alang sa ubo."],
     studies: [
-      ["review", 2020, "Alegado-Bagaoisan et al., Acta Medica Philippina", "10.47895/amp.v54i1.1096", ["7 randomized trials, 308 children and young people aged 2 to 21 with cough. Lagundi or placebo.", "7 randomized trial, 308 bata at kabataang 2 hanggang 21 taong gulang na may ubo. Lagundi o placebo.", "7 ka randomized trial, 308 ka bata ug batan-on nga 2 hangtod 21 anyos nga giubo. Lagundi o placebo."], ["In the syrup studies, coughing became less frequent. A breathing test did not improve clearly more than with placebo.", "Dumalang ang ubo sa mga pag-aaral ng syrup. Hindi malinaw na mas bumuti ang pagsusuri sa paghinga kumpara sa placebo.", "Milagat ang ubo sa mga pagtuon sa syrup. Dili klaro nga mas miayo ang pagsulay sa ginhawa kaysa placebo."], ["Some trials were never published. They tested prepared medicines, not a home brew.", "May mga trial na hindi nailathala. Gawang gamot ang sinubok, hindi timplang bahay.", "May mga trial nga wala mapatik. Hinimong tambal ang gisulayan, dili timpla sa balay."]],
-      ["trial", 2022, "Alvero et al., Acta Medica Philippina", "10.47895/amp.vi0.2911", ["335 adults in Cavite with a short-term cough. Lagundi capsules compared with lagundi tablets for three days.", "335 nasa hustong gulang sa Cavite na may panandaliang ubo. Kapsulang lagundi kumpara sa tabletang lagundi, tatlong araw.", "335 ka hamtong sa Cavite nga giubo. Kapsula nga lagundi gitandi sa tableta nga lagundi, tulo ka adlaw."], ["Most people in both groups said they felt better. Side effects were few and mild.", "Karamihan sa dalawang grupo ang nagsabing bumuti sila. Kaunti at banayad ang side effect.", "Kadaghanan sa duha ka grupo ang miingon nga miayo sila. Gamay ug hinay ang side effect."], ["Everyone took lagundi, so it cannot show how many would have improved without it. It tested a branded product.", "Lahat ay uminom ng lagundi, kaya hindi nito maipapakita kung ilan ang bubuti kahit wala ito. May tatak na produkto ang sinubok.", "Tanan nag-inom og lagundi, busa dili kini makapakita kon pila ang moayo bisan wala kini. Produkto nga may tatak ang gisulayan."]],
+      ["review", 2020, "Alegado-Bagaoisan et al., Acta Medica Philippina", "10.47895/amp.v54i1.1096", ["7 randomized trials, 308 children and young people aged 2 to 21 with cough. Five-leaved chaste tree (lagundi) or placebo.", "7 randomized trial, 308 bata at kabataang 2 hanggang 21 taong gulang na may ubo. Lagundi o placebo.", "7 ka randomized trial, 308 ka bata ug batan-on nga 2 hangtod 21 anyos nga giubo. Lagundi o placebo."], ["In the syrup studies, coughing became less frequent. A breathing test did not improve clearly more than with placebo.", "Dumalang ang ubo sa mga pag-aaral ng syrup. Hindi malinaw na mas bumuti ang pagsusuri sa paghinga kumpara sa placebo.", "Milagat ang ubo sa mga pagtuon sa syrup. Dili klaro nga mas miayo ang pagsulay sa ginhawa kaysa placebo."], ["Some trials were never published. They tested prepared medicines, not a home brew.", "May mga trial na hindi nailathala. Gawang gamot ang sinubok, hindi timplang bahay.", "May mga trial nga wala mapatik. Hinimong tambal ang gisulayan, dili timpla sa balay."]],
+      ["trial", 2022, "Alvero et al., Acta Medica Philippina", "10.47895/amp.vi0.2911", ["335 adults in Cavite with a short-term cough. Five-leaved chaste tree (lagundi) capsules compared with tablets for three days.", "335 nasa hustong gulang sa Cavite na may panandaliang ubo. Kapsulang lagundi kumpara sa tabletang lagundi, tatlong araw.", "335 ka hamtong sa Cavite nga giubo. Kapsula nga lagundi gitandi sa tableta nga lagundi, tulo ka adlaw."], ["Most people in both groups said they felt better. Side effects were few and mild.", "Karamihan sa dalawang grupo ang nagsabing bumuti sila. Kaunti at banayad ang side effect.", "Kadaghanan sa duha ka grupo ang miingon nga miayo sila. Gamay ug hinay ang side effect."], ["Everyone took the herb, so it cannot show how many would have improved without it. It tested a branded product.", "Lahat ay uminom ng lagundi, kaya hindi nito maipapakita kung ilan ang bubuti kahit wala ito. May tatak na produkto ang sinubok.", "Tanan nag-inom og lagundi, busa dili kini makapakita kon pila ang moayo bisan wala kini. Produkto nga may tatak ang gisulayan."]],
       ["overview", 2022, "Clemen-Pascual et al., Toxicology Reports", "10.1016/j.toxrep.2021.12.002",
-        ["A laboratory comparison of 53 Philippine medicinal plants that used lagundi as its reference.", "Paghahambing sa laboratoryo ng 53 halamang gamot sa Pilipinas na lagundi ang batayan.", "Pagtandi sa laboratoryo sa 53 ka tanom nga tambal sa Pilipinas nga ang lagundi ang sukaranan."],
-        ["The authors state that lagundi was approved by the Philippine FDA as an herbal drug for cough and asthma after clinical trials.", "Ayon sa mga may-akda, inaprubahan ng Philippine FDA ang lagundi bilang halamang gamot para sa ubo at hika matapos ang mga clinical trial.", "Matod sa mga tagsulat, giaprobahan sa Philippine FDA ang lagundi isip herbal nga tambal sa ubo ug hubak human sa mga clinical trial."],
+        ["A laboratory comparison of 53 Philippine medicinal plants that used five-leaved chaste tree as its reference.", "Paghahambing sa laboratoryo ng 53 halamang gamot sa Pilipinas na lagundi ang batayan.", "Pagtandi sa laboratoryo sa 53 ka tanom nga tambal sa Pilipinas nga ang lagundi ang sukaranan."],
+        ["The authors state that five-leaved chaste tree (lagundi) was approved by the Philippine FDA as an herbal drug for cough and asthma after clinical trials.", "Ayon sa mga may-akda, inaprubahan ng Philippine FDA ang lagundi bilang halamang gamot para sa ubo at hika matapos ang mga clinical trial.", "Matod sa mga tagsulat, giaprobahan sa Philippine FDA ang lagundi isip herbal nga tambal sa ubo ug hubak human sa mga clinical trial."],
         ["This paper reports the approval but does not contain the trials. Approval of a product does not cover home preparations.", "Binanggit lang dito ang pag-apruba, wala rito ang mga trial. Hindi saklaw ng pag-apruba sa produkto ang timplang bahay.", "Gihisgotan ra dinhi ang pag-aprobar, wala dinhi ang mga trial. Dili sakop sa pag-aprobar sa produkto ang giandam sa balay."]],
       ["lab", 2012, "Haq et al., Natural Product Research", "10.1080/14786419.2010.534472",
         ["Mice. A butanol extract of the plant.", "Mga daga. Katas ng halaman gamit ang butanol.", "Mga ilaga. Duga sa tanom gamit ang butanol."],
@@ -150,7 +150,7 @@ const plants = [
     shots: [["flower", "Sun Jiao (Interaccoonale), CC BY 4.0, Wikimedia Commons. Shows the variety cannabifolia"], ["fruit", "Alex Abair, CC BY 4.0, Wikimedia Commons"]],
   },
   {
-    id: "niyog", name: "Niyog-niyogan", latin: "Quisqualis indica", also: "Combretum indicum, Chinese honeysuckle, Rangoon creeper",
+    id: "niyog", name: ["Rangoon creeper", "Niyog-niyogan", "Niyog-niyogan"], latin: "Quisqualis indica", also: "Combretum indicum, Chinese honeysuckle, Rangoon creeper",
     tier: "trial", topics: ["worms"],
     use: ["The dried seeds are traditionally used for intestinal worms.", "Nakaugaliang gamitin ang tuyong buto para sa bulate sa bituka.", "Naandang gamiton ang uga nga liso alang sa bitok sa tinai."],
     studies: [
@@ -167,11 +167,11 @@ const plants = [
     shots: [["leaf", "M108t, CC BY 4.0, Wikimedia Commons"], ["whole", "Krish Dulal, CC BY-SA 3.0, Wikimedia Commons"]],
   },
   {
-    id: "sambong", name: "Sambong", latin: "Blumea balsamifera", also: "Ngai camphor, lakad-bulan",
+    id: "sambong", name: ["Ngai camphor", "Sambong", "Sambong"], latin: "Blumea balsamifera", also: "Ngai camphor, lakad-bulan",
     tier: "review", topics: ["urine"],
     use: ["The leaves are traditionally used for kidney stones and to increase urination.", "Nakaugaliang gamitin ang dahon para sa bato sa kidney at bilang pampaihi.", "Naandang gamiton ang dahon alang sa bato sa kidney ug isip pampaihi."],
     studies: [
-      ["review", 2020, "Tolosa et al., Acta Medica Philippina", "10.47895/amp.v54i1.1102", ["4 randomized trials in people with urinary stones. Sambong tablets.", "4 na randomized trial sa mga may bato sa daanan ng ihi. Tabletang sambong.", "4 ka randomized trial sa mga may bato sa agianan sa ihi. Tableta nga sambong."], ["Stones shrank or passed more often than with placebo.", "Mas madalas lumiit o lumabas ang bato kumpara sa placebo.", "Mas kanunay migamay o migawas ang bato kaysa placebo."], ["Only four trials, some never published. Stones can block urine or become infected, so they need medical care.", "Apat na trial lang, at may hindi nailathala. Maaaring bumara o magkaimpeksiyon ang bato, kaya kailangan ng doktor.", "Upat ra ka trial, ug may wala mapatik. Mahimong mobabag o maimpeksiyon ang bato, busa kinahanglan og doktor."]],
+      ["review", 2020, "Tolosa et al., Acta Medica Philippina", "10.47895/amp.v54i1.1102", ["4 randomized trials in people with urinary stones. Ngai camphor (sambong) tablets.", "4 na randomized trial sa mga may bato sa daanan ng ihi. Tabletang sambong.", "4 ka randomized trial sa mga may bato sa agianan sa ihi. Tableta nga sambong."], ["Stones shrank or passed more often than with placebo.", "Mas madalas lumiit o lumabas ang bato kumpara sa placebo.", "Mas kanunay migamay o migawas ang bato kaysa placebo."], ["Only four trials, some never published. Stones can block urine or become infected, so they need medical care.", "Apat na trial lang, at may hindi nailathala. Maaaring bumara o magkaimpeksiyon ang bato, kaya kailangan ng doktor.", "Upat ra ka trial, ug may wala mapatik. Mahimong mobabag o maimpeksiyon ang bato, busa kinahanglan og doktor."]],
       ["overview", 2014, "Pang et al., Molecules", "10.3390/molecules19079453",
         ["A review of the plant’s chemistry and pharmacology.", "Pagsusuri sa kemika at epekto ng halaman.", "Pagrepaso sa kemika ug epekto sa tanom."],
         ["Many laboratory activities are described. Some traditional uses still need to be verified.", "Maraming epekto sa laboratoryo ang inilarawan. Kailangan pang patunayan ang ilang nakaugaliang gamit.", "Daghang epekto sa laboratoryo ang gihulagway. Kinahanglan pang pamatud-an ang pipila ka naandang gamit."],
@@ -184,7 +184,7 @@ const plants = [
     shots: [["leaf", "David E Mead, CC0, Wikimedia Commons"], ["whole", "Abdul Hanif Arromy, CC BY 4.0, Wikimedia Commons"]],
   },
   {
-    id: "tsaang", name: "Tsaang-gubat", latin: "Carmona retusa", also: "Ehretia microphylla, Ehretia buxifolia, Fukien tea, wild tea",
+    id: "tsaang", name: ["Fukien tea", "Tsaang-gubat", "Tsaang-gubat"], latin: "Carmona retusa", also: "Ehretia microphylla, Ehretia buxifolia, Fukien tea, wild tea",
     tier: "listed", topics: ["stomach", "mouth"],
     use: ["The leaves are traditionally used for stomach pain.", "Nakaugaliang gamitin ang dahon para sa sakit ng tiyan.", "Naandang gamiton ang dahon alang sa sakit sa tiyan."],
     studies: [
@@ -201,9 +201,9 @@ const plants = [
     shots: [["flower", "M108t, CC BY 4.0, Wikimedia Commons"], ["fruit", "Keisotyo, CC BY-SA 4.0, Wikimedia Commons"]],
   },
   {
-    id: "ulasimang", name: "Ulasimang bato", latin: "Peperomia pellucida", also: "pansit-pansitan, shiny bush",
+    id: "ulasimang", name: ["Shiny bush", "Ulasimang bato", "Ulasimang bato"], latin: "Peperomia pellucida", also: "pansit-pansitan, shiny bush",
     tier: "listed", topics: ["uric"],
-    use: ["Also called pansit-pansitan. Traditionally used for gout and high uric acid.", "Tinatawag ding pansit-pansitan. Nakaugaliang gamitin para sa gout at mataas na uric acid.", "Gitawag pod nga pansit-pansitan. Naandang gamiton sa gout ug taas nga uric acid."],
+    use: ["Traditionally used for gout and high uric acid.", "Tinatawag ding pansit-pansitan. Nakaugaliang gamitin para sa gout at mataas na uric acid.", "Gitawag pod nga pansit-pansitan. Naandang gamiton sa gout ug taas nga uric acid."],
     studies: [
       ["overview", 2019, "Alves et al., J Ethnopharmacology", "10.1016/j.jep.2018.12.021",
         ["A critical review of published chemistry and laboratory studies.", "Mapanuring pagbasa sa mga pag-aaral sa kemika at laboratoryo.", "Kritikal nga pagrepaso sa mga gipatik nga pagtuon sa kemika ug laboratoryo."],
@@ -217,12 +217,12 @@ const plants = [
     shots: [["flower", "Nativeplants garden, CC BY 4.0, Wikimedia Commons"], ["whole", "Obsidian Soul, CC BY-SA 4.0, Wikimedia Commons"]],
   },
   {
-    id: "yerba", name: "Yerba buena", latin: "Mentha cordifolia", also: "Mentha × cordifolia, hierba buena, mint, marsh mint",
+    id: "yerba", name: ["Marsh mint", "Yerba buena", "Yerba buena"], latin: "Mentha cordifolia", also: "Mentha × cordifolia, hierba buena, mint, marsh mint",
     tier: "listed", topics: ["pain"],
     use: ["This mint is traditionally used for toothache and headache.", "Nakaugaliang gamitin ang halamang ito para sa sakit ng ngipin at ulo.", "Naandang gamiton kining tanoma sa sakit sa ngipon ug ulo."],
     studies: [
       ["trial", 1985, "Garcia and Topacio, J Philippine Dental Association", "pmid:3869250",
-        ["Patients with pain after a tooth extraction. Yerba buena and lagundi were screened.", "Mga pasyenteng may sakit matapos mabunutan ng ngipin. Sinubok ang yerba buena at lagundi.", "Mga pasyente nga gisakitan human ibton ang ngipon. Gisulayan ang yerba buena ug lagundi."],
+        ["Patients with pain after a tooth extraction. Marsh mint and five-leaved chaste tree were screened.", "Mga pasyenteng may sakit matapos mabunutan ng ngipin. Sinubok ang yerba buena at lagundi.", "Mga pasyente nga gisakitan human ibton ang ngipon. Gisulayan ang yerba buena ug lagundi."],
         ["The public index has only the title. We could not read the results.", "Pamagat lang ang nasa pampublikong talaan. Hindi namin nabasa ang resulta.", "Titulo ra ang naa sa publikong talaan. Wala namo mabasa ang resulta."],
         ["A listed title is not evidence that it worked.", "Hindi patunay na mabisa ito ang pagkakaroon ng pamagat sa talaan.", "Ang titulo sa listahan dili pamatuod nga epektibo kini."]],
     ],
@@ -234,20 +234,20 @@ const plants = [
   },
   // ---- Common Philippine herbal plants that are not on PITAHC's list of ten.
   {
-    id: "banaba", name: "Banaba", latin: "Lagerstroemia speciosa", also: "queen’s flower, giant crape myrtle", extra: true,
+    id: "banaba", name: ["Queen’s flower", "Banaba", "Banaba"], latin: "Lagerstroemia speciosa", also: "queen’s flower, giant crape myrtle", extra: true,
     tier: "trial", topics: ["sugar"],
     use: ["The leaves are traditionally brewed as a tea by people with diabetes.", "Nakaugaliang gawing tsaa ang dahon ng mga may diyabetis.", "Naandang himoong tsa ang dahon sa mga may diabetes."],
     studies: [
       ["trial", 2022, "López-Murillo et al., J Medicinal Food", "10.1089/jmf.2021.0039",
-        ["24 people with metabolic syndrome. Banaba capsules or placebo for 12 weeks.", "24 taong may metabolic syndrome. Kapsulang banaba o placebo, 12 linggo.", "24 ka tawo nga may metabolic syndrome. Kapsula nga banaba o placebo, 12 ka semana."],
-        ["Fasting blood sugar, triglycerides and the upper blood pressure number fell a little in the banaba group.", "Bahagyang bumaba ang fasting blood sugar, triglycerides at mataas na numero ng presyon sa grupong uminom ng banaba.", "Mikunhod og gamay ang fasting blood sugar, triglycerides ug taas nga numero sa presyon sa grupo nga nag-inom og banaba."],
-        ["Only 12 people took banaba. The changes reported compare each group with its own starting point.", "12 katao lang ang uminom ng banaba. Ikinumpara ang bawat grupo sa sarili nitong simula.", "12 ra ka tawo ang nag-inom og banaba. Gitandi ang matag grupo sa kaugalingon niining sinugdanan."]],
+        ["24 people with metabolic syndrome. Queen’s flower (banaba) capsules or placebo for 12 weeks.", "24 taong may metabolic syndrome. Kapsulang banaba o placebo, 12 linggo.", "24 ka tawo nga may metabolic syndrome. Kapsula nga banaba o placebo, 12 ka semana."],
+        ["Fasting blood sugar, triglycerides and the upper blood pressure number fell a little in the group that took the herb.", "Bahagyang bumaba ang fasting blood sugar, triglycerides at mataas na numero ng presyon sa grupong uminom ng banaba.", "Mikunhod og gamay ang fasting blood sugar, triglycerides ug taas nga numero sa presyon sa grupo nga nag-inom og banaba."],
+        ["Only 12 people took the herb. The changes reported compare each group with its own starting point.", "12 katao lang ang uminom ng banaba. Ikinumpara ang bawat grupo sa sarili nitong simula.", "12 ra ka tawo ang nag-inom og banaba. Gitandi ang matag grupo sa kaugalingon niining sinugdanan."]],
       ["trial", 2003, "Judy et al., J Ethnopharmacology", "10.1016/s0378-8741(03)00122-3",
         ["People with type 2 diabetes. A standardized leaf extract for two weeks.", "Mga taong may type 2 diabetes. Katas ng dahon na may takdang dami, dalawang linggo.", "Mga tawo nga may type 2 diabetes. Duga sa dahon nga may piho nga gidaghanon, duha ka semana."],
         ["Blood sugar was lower while taking the extract. The effect depended on the type of capsule.", "Bumaba ang asukal sa dugo habang iniinom ang katas. Iba-iba ang epekto ayon sa uri ng kapsula.", "Mikunhod ang asukal sa dugo samtang giinom ang duga. Nagdepende ang epekto sa klase sa kapsula."],
         ["Two weeks is very short, and the abstract does not say how many people took part.", "Napakaikli ng dalawang linggo, at hindi sinabi sa abstract kung ilan ang lumahok.", "Mugbo ra kaayo ang duha ka semana, ug wala isulti sa abstract kon pila ang miapil."]],
       ["overview", 2012, "Stohs et al., Phytotherapy Research", "10.1002/ptr.3664",
-        ["A review of animal, laboratory and human studies on banaba and corosolic acid.", "Pagsusuri ng mga pag-aaral sa hayop, laboratoryo at tao tungkol sa banaba at corosolic acid.", "Pagrepaso sa mga pagtuon sa hayop, laboratoryo ug tawo bahin sa banaba ug corosolic acid."],
+        ["A review of animal, laboratory and human studies on queen’s flower and corosolic acid.", "Pagsusuri ng mga pag-aaral sa hayop, laboratoryo at tao tungkol sa banaba at corosolic acid.", "Pagrepaso sa mga pagtuon sa hayop, laboratoryo ug tawo bahin sa banaba ug corosolic acid."],
         ["The authors describe blood sugar effects and found no reported side effects.", "Inilarawan ng mga may-akda ang epekto sa asukal sa dugo at wala silang nakitang naiulat na side effect.", "Gihulagway sa mga tagsulat ang epekto sa asukal sa dugo ug wala silay nakit-ang gireport nga side effect."],
         ["No reported side effects does not mean none exist, especially with few long studies.", "Hindi porke walang naiulat na side effect ay wala na talaga, lalo na at kakaunti ang mahahabang pag-aaral.", "Dili pasabot nga walay side effect kay walay nareport, labi na nga gamay ra ang tag-as nga pagtuon."]],
     ],
@@ -258,7 +258,7 @@ const plants = [
     shots: [["flower", "HM Emon, CC BY 4.0, iNaturalist"], ["fruit", "olmagon, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "guyabano", name: "Guyabano", latin: "Annona muricata", also: "soursop, graviola, labana", extra: true,
+    id: "guyabano", name: ["Soursop", "Guyabano", "Guyabano"], latin: "Annona muricata", also: "soursop, graviola, labana", extra: true,
     tier: "trial", topics: ["heart", "uric"],
     use: ["The fruit is eaten and the leaves are traditionally brewed as a tea. Many people ask about it for cancer.", "Kinakain ang prutas at nakaugaliang gawing tsaa ang dahon. Marami ang nagtatanong tungkol dito para sa kanser.", "Gikaon ang prutas ug naandang himoong tsa ang dahon. Daghan ang mangutana bahin niini alang sa kanser."],
     studies: [
@@ -271,7 +271,7 @@ const plants = [
         ["Blood from the extract group had more effect on cancer cells in a dish.", "Mas may epekto sa cancer cells sa laboratoryo ang dugo ng grupong uminom ng katas.", "Mas may epekto sa cancer cells sa laboratoryo ang dugo sa grupo nga nag-inom og duga."],
         ["This did not test whether people lived longer or whether cancer stayed away. It is not a cancer treatment.", "Hindi sinubok kung humaba ang buhay o kung hindi bumalik ang kanser. Hindi ito gamot sa kanser.", "Wala sulayi kon mitaas ba ang kinabuhi o wala mobalik ang kanser. Dili kini tambal sa kanser."]],
     ],
-    safety: ["A 2022 study of 180 Caribbean patients linked guyabano and related fruits, juice and leaf tea to worse Parkinson-like illness and thinking problems. Ask a doctor before using it often, above all with Parkinson’s disease.", "Iniugnay ng isang pag-aaral noong 2022 sa 180 pasyente sa Caribbean ang guyabano at mga kauri nitong prutas, katas at tsaa sa mas malalang sakit na parang Parkinson at problema sa pag-iisip. Magtanong sa doktor bago ito dalasan, lalo na kung may Parkinson’s disease.", "Usa ka pagtuon niadtong 2022 sa 180 ka pasyente sa Caribbean ang naglambigit sa guyabano ug mga kaliwat niining prutas, duga ug tsa sa mas grabeng sakit nga morag Parkinson ug problema sa panghunahuna. Pangutana sa doktor sa dili pa kini subsobon, labi na kon may Parkinson’s disease."],
+    safety: ["A 2022 study of 180 Caribbean patients linked soursop and related fruits, juice and leaf tea to worse Parkinson-like illness and thinking problems. Ask a doctor before using it often, above all with Parkinson’s disease.", "Iniugnay ng isang pag-aaral noong 2022 sa 180 pasyente sa Caribbean ang guyabano at mga kauri nitong prutas, katas at tsaa sa mas malalang sakit na parang Parkinson at problema sa pag-iisip. Magtanong sa doktor bago ito dalasan, lalo na kung may Parkinson’s disease.", "Usa ka pagtuon niadtong 2022 sa 180 ka pasyente sa Caribbean ang naglambigit sa guyabano ug mga kaliwat niining prutas, duga ug tsa sa mas grabeng sakit nga morag Parkinson ug problema sa panghunahuna. Pangutana sa doktor sa dili pa kini subsobon, labi na kon may Parkinson’s disease."],
     safetyId: "10.1002/mds.29222",
     art: "Francisco Manuel Blanco, Flora de Filipinas, plate 196",
     photo: "Jonathan Eisen, CC BY 4.0, iNaturalist",
@@ -279,7 +279,7 @@ const plants = [
     shots: [["flower", "ldgc, CC BY-SA 4.0, iNaturalist"], ["leaf", "Sunday Berlioz KAKPO, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "dilaw", name: "Luyang dilaw", latin: "Curcuma longa", also: "turmeric, dulaw, kalawag", extra: true,
+    id: "dilaw", name: ["Turmeric", "Luyang dilaw", "Luyang dilaw"], latin: "Curcuma longa", also: "turmeric, dulaw, kalawag", extra: true,
     tier: "review", topics: ["pain"],
     use: ["A cooking spice. Also traditionally taken as a warm drink for aches.", "Pampalasa sa pagluluto. Nakaugalian ding inumin nang mainit para sa pananakit.", "Lamas sa pagluto. Naandan pod nga imnon nga init alang sa kasakit."],
     studies: [
@@ -300,9 +300,9 @@ const plants = [
     shots: [["flower", "Cristina Sininho Sa, CC BY 4.0, iNaturalist"], ["leaf", "葉子, CC0, iNaturalist"]],
   },
   {
-    id: "luya", name: "Luya", latin: "Zingiber officinale", also: "ginger, luy-a, salabat (the drink)", extra: true,
+    id: "luya", name: ["Ginger", "Luya", "Luya"], latin: "Zingiber officinale", also: "ginger, luy-a, salabat (the drink)", extra: true,
     tier: "review", topics: ["stomach", "pain", "cough"],
-    use: ["An everyday spice. Salabat, a warm ginger drink, is a common home remedy for a sore throat or upset stomach.", "Pang-araw-araw na pampalasa. Karaniwang lunas sa bahay ang salabat para sa masakit na lalamunan o sikmura.", "Adlaw-adlaw nga lamas. Komon nga tambal sa balay ang salabat alang sa sakit nga tutunlan o tiyan."],
+    use: ["An everyday spice. Warm ginger tea (salabat) is a common home remedy for a sore throat or upset stomach.", "Pang-araw-araw na pampalasa. Karaniwang lunas sa bahay ang salabat para sa masakit na lalamunan o sikmura.", "Adlaw-adlaw nga lamas. Komon nga tambal sa balay ang salabat alang sa sakit nga tutunlan o tiyan."],
     studies: [
       ["review", 2020, "Anh et al., Nutrients", "10.3390/nu12010157",
         ["109 randomized trials of ginger for many conditions.", "109 randomized trial ng luya para sa iba’t ibang kondisyon.", "109 ka randomized trial sa luya alang sa lain-laing kondisyon."],
@@ -324,7 +324,7 @@ const plants = [
     shots: [["root", "Diogo Luiz, CC BY 4.0, iNaturalist"], ["flower", "R K, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "malunggay", name: "Malunggay", latin: "Moringa oleifera", also: "moringa, horseradish tree, kamunggay", extra: true,
+    id: "malunggay", name: ["Moringa", "Malunggay", "Malunggay"], latin: "Moringa oleifera", also: "moringa, horseradish tree, kamunggay", extra: true,
     tier: "review", topics: ["sugar"],
     use: ["The leaves are a common vegetable. Many families also give them to breastfeeding mothers.", "Karaniwang gulay ang dahon. Ibinibigay rin ito ng maraming pamilya sa nagpapasusong ina.", "Komon nga utanon ang dahon. Ihatag pod kini sa daghang pamilya sa nagpasuso nga inahan."],
     studies: [
@@ -345,7 +345,7 @@ const plants = [
     shots: [["flower", "AnnLazaro, CC BY-SA 4.0, iNaturalist"], ["pod", "The Great Walter, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "oregano", name: "Oregano", latin: "Coleus amboinicus", also: "Plectranthus amboinicus, Cuban oregano, kalabo, suganda", extra: true,
+    id: "oregano", name: ["Cuban oregano", "Oregano", "Oregano"], latin: "Coleus amboinicus", also: "Plectranthus amboinicus, Cuban oregano, kalabo, suganda", extra: true,
     tier: "trial", topics: ["cough", "milk"],
     use: ["The thick, scented leaves are a common home remedy for cough. In Batak communities in Indonesia, new mothers eat them as a vegetable.", "Karaniwang lunas sa bahay para sa ubo ang makapal at mabangong dahon. Sa mga Batak sa Indonesia, kinakain ito ng mga bagong panganak.", "Komon nga tambal sa balay alang sa ubo ang baga ug humot nga dahon. Sa mga Batak sa Indonesia, gikaon kini sa mga bag-ong nanganak."],
     studies: [
@@ -362,7 +362,7 @@ const plants = [
     shots: [["flower", "Aravinth, CC BY 4.0, iNaturalist"], ["whole", "rajesh rocky, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "sabila", name: "Sabila", latin: "Aloe vera", also: "aloe, Aloe barbadensis", extra: true,
+    id: "sabila", name: ["Aloe vera", "Sabila", "Sabila"], latin: "Aloe vera", also: "aloe, Aloe barbadensis", extra: true,
     tier: "review", topics: ["skin"],
     use: ["The clear gel inside the leaf is traditionally put on burns, skin and hair.", "Nakaugaliang ipahid sa paso, balat at buhok ang malinaw na gel sa loob ng dahon.", "Naandang ipahid sa paso, panit ug buhok ang tin-aw nga gel sa sulod sa dahon."],
     studies: [
@@ -379,7 +379,7 @@ const plants = [
     shots: [["flower", "Jacek Pietruszewski, CC BY 4.0, iNaturalist"], ["leaf", "Kevin Faccenda, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "serpentina", name: "Serpentina", latin: "Andrographis paniculata", also: "sinta, king of bitters, green chiretta", extra: true,
+    id: "serpentina", name: ["Green chiretta", "Serpentina", "Serpentina"], latin: "Andrographis paniculata", also: "sinta, king of bitters, green chiretta", extra: true,
     tier: "review", topics: ["cough"],
     use: ["A very bitter leaf. Traditionally used in Asia for coughs, colds and flu.", "Napakapait na dahon. Nakaugaliang gamitin sa Asya para sa ubo, sipon at trangkaso.", "Pait kaayo nga dahon. Naandang gamiton sa Asya alang sa ubo, sip-on ug trangkaso."],
     studies: [
@@ -400,7 +400,7 @@ const plants = [
     shots: [["flower", "Swarochi Tathagath, CC BY 4.0, iNaturalist"], ["leaf", "Thomas Mesaglio, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "tanglad", name: "Tanglad", latin: "Cymbopogon citratus", also: "lemongrass, salay", extra: true,
+    id: "tanglad", name: ["Lemongrass", "Tanglad", "Tanglad"], latin: "Cymbopogon citratus", also: "lemongrass, salay", extra: true,
     tier: "trial", topics: ["urine", "mouth"],
     use: ["Used in cooking and as a warm tea. In Brazil the tea is traditionally taken for sleep and nerves.", "Ginagamit sa pagluluto at bilang mainit na tsaa. Sa Brazil, nakaugaliang inumin ang tsaa para makatulog at kumalma.", "Gigamit sa pagluto ug isip init nga tsa. Sa Brazil, naandang imnon ang tsa aron makatulog ug mokalma."],
     studies: [
@@ -425,12 +425,12 @@ const plants = [
     shots: [["flower", "Sam Kieschnick, CC BY 4.0, iNaturalist"], ["leaf", "Sunday Berlioz KAKPO, CC BY 4.0, iNaturalist"]],
   },
   {
-    id: "tawatawa", name: "Tawa-tawa", latin: "Euphorbia hirta", also: "gatas-gatas, asthma plant", extra: true,
+    id: "tawatawa", name: ["Hairy spurge", "Tawa-tawa", "Tawa-tawa"], latin: "Euphorbia hirta", also: "gatas-gatas, asthma plant", extra: true,
     tier: "trial", topics: ["fever"],
     use: ["The best known folk remedy for dengue in the Philippines, usually as a boiled drink.", "Pinakakilalang katutubong lunas sa dengue sa Pilipinas, karaniwang pinakukuluan at iniinom.", "Labing inila nga lumad nga tambal sa dengue sa Pilipinas, kasagaran pabukalan ug imnon."],
     studies: [
       ["review", 2018, "Perera et al., J Tropical Medicine", "10.1155/2018/2048530",
-        ["8 papers on tawa-tawa and dengue. Only one was a human trial.", "8 papel tungkol sa tawa-tawa at dengue. Isa lang ang pag-aaral sa tao.", "8 ka papel bahin sa tawa-tawa ug dengue. Usa ra ang pagtuon sa tawo."],
+        ["8 papers on hairy spurge and dengue. Only one was a human trial.", "8 papel tungkol sa tawa-tawa at dengue. Isa lang ang pag-aaral sa tao.", "8 ka papel bahin sa tawa-tawa ug dengue. Usa ra ang pagtuon sa tawo."],
         ["Animal and laboratory work suggested effects on platelets and the virus.", "May pahiwatig ng epekto sa platelet at virus sa mga pag-aaral sa hayop at laboratoryo.", "May timailhan sa epekto sa platelet ug virus sa mga pagtuon sa hayop ug laboratoryo."],
         ["The authors say there are too few studies and ask for well-controlled human trials.", "Ayon sa mga may-akda, kulang ang mga pag-aaral at kailangan ng maayos na trial sa tao.", "Matod sa mga tagsulat, kulang ang mga pagtuon ug kinahanglan og maayong trial sa tawo."]],
       ["before", 2012, "Mir et al., J Ayub Med Coll Abbottabad", "pmid:24669596",

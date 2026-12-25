@@ -21,7 +21,7 @@ The guide suggests one minute for the scene, three for the live demo and one for
 | Time | Show | Say |
 |---|---|---|
 | 1:00 | **Home**, tap **Try Mika's example**, then **Visit**, the medicines question | Mika is invented. She forgot a medicine's name. "I don't know" is a useful answer, and nothing is guessed. |
-| 1:40 | **Remedies**, **Lagundi**: the pictured steps, then Safety | What to prepare, each step, the studies, and who should ask first. It also says what we could not find. |
+| 1:40 | **Remedies**, search **lagundi**, open **Five-leaved chaste tree**: the pictured steps, then Safety | What to prepare, each step, the studies, and who should ask first. It also says what we could not find. |
 | 2:25 | **Map**, search **vicente sotto**, tap it, **Directions** | PhilHealth's list on a real map. If the map fails, the list still works. |
 | 2:55 | The summary for the doctor, then switch to Cebuano | One page, her words. The labels change language, her words don't. |
 | 3:30 | **Medicines**, Mika's prescription, then the unclear one | Unclear text cannot become a schedule. That is on purpose. |

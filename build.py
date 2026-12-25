@@ -65,7 +65,6 @@ def build():
     for p in (SRC / "vendor").iterdir():
         out["vendor/" + p.name] = p.read_bytes()
     out["LICENSES.md"] = (ROOT / "LICENSES.md").read_bytes()
-    out[".nojekyll"] = b""  # GitHub Pages
     out["vercel.json"] = read("vercel.json").encode("utf8")  # security headers
     assert b"unsafe-inline" not in out["dahon-offline.html"] and not re.search(rb"__[A-Z]+__", out["index.html"])
     return out

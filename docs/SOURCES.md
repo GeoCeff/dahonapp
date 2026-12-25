@@ -13,7 +13,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 
 ## Plants
 
-### Akapulko (*Senna alata*)
+### Candle bush (*Senna alata*)
 
 - Steps, ringworm (buni), an-an, athlete’s foot: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, same skin problems, if the raw juice irritates: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
@@ -22,7 +22,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Study (trial): Thamlikitkul, V., Bunyapraphatsara, N., Dechatiwongse, T., Theerapong, S., Chantrakul, C., Thanaveerasuwan, T., Nimitnon, S., Boonroj, P., Punkrut, W., & Gingsungneon, V. (1990). Randomized controlled trial of Cassia alata Linn. for constipation. *Journal of the Medical Association of Thailand, 73*(4), 217–222. <https://pubmed.ncbi.nlm.nih.gov/2203870/> Limit: A different use from the skin tradition. It shows that swallowing the leaf has real effects.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Akapulko.html)
 
-### Ampalaya (*Momordica charantia*)
+### Bitter melon (*Momordica charantia*)
 
 - Steps, blood sugar, as food: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, blood sugar, as a boiled drink: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
@@ -33,7 +33,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Basch, E., Gabardi, S., & Ulbricht, C. (2003). Bitter melon (Momordica charantia): a review of efficacy and safety. *American Journal of Health-System Pharmacy, 60*(4), 356–359. <https://doi.org/10.1093/ajhp/60.4.356>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Ampalaya.html)
 
-### Bawang (*Allium sativum*)
+### Garlic (*Allium sativum*)
 
 - Steps, cholesterol, as food: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, cough and colds, in soup: Common household practice, no written source found
@@ -43,7 +43,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Tattelman, E. (2005). Health effects of garlic. *American Family Physician, 72*(1), 103–106. <https://pubmed.ncbi.nlm.nih.gov/16035690/>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Bawang.html)
 
-### Bayabas (*Psidium guajava*)
+### Guava (*Psidium guajava*)
 
 - Steps, washing scabies (galis) and wounds with pus: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, swollen gums: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
@@ -54,24 +54,24 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Study (trial): Lozoya, X., Reyes-Morales, H., Chávez-Soto, M. A., Martínez-García, M. d. e. l.  . C., Soto-González, Y., & Doubova, S. V. (2002). Intestinal anti-spasmodic effect of a phytodrug of Psidium guajava folia in the treatment of acute diarrheic disease. *Journal of Ethnopharmacology, 83*(1-2), 19–24. <https://doi.org/10.1016/s0378-8741(02)00185-x> Limit: A small study of one product. It does not replace rehydration or care for severe diarrhea.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Bayabas.html)
 
-### Lagundi (*Vitex negundo*)
+### Five-leaved chaste tree (*Vitex negundo*)
 
 - Steps, cough: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, fever, headache and flu: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (review): Alegado-Bagaoisan, D.-M., Castro, M. C. R., & Purificacion, J. M. (2020). A systematic review on Vitex negundo (NIRPROMP formulations) for the treatment of acute cough of mild to moderate severity in pediatric patients. *Acta Medica Philippina, 54*(1). <https://doi.org/10.47895/amp.v54i1.1096> Limit: Some trials were never published. They tested prepared medicines, not a home brew.
-- Study (trial): Alvero, R. G. Y., Alvero, J. R., & Balaccua, G. P. (2022). Comparison of efficacy and safety of Vitex negundo 600 mg (Ascof® Forte) capsules with Vitex negundo 600 mg (Ascof® Forte) tablets in the treatment of acute uncomplicated cough among Filipino adults in Cavite. *Acta Medica Philippina, 56*(12). <https://doi.org/10.47895/amp.vi0.2911> Limit: Everyone took lagundi, so it cannot show how many would have improved without it. It tested a branded product.
+- Study (trial): Alvero, R. G. Y., Alvero, J. R., & Balaccua, G. P. (2022). Comparison of efficacy and safety of Vitex negundo 600 mg (Ascof® Forte) capsules with Vitex negundo 600 mg (Ascof® Forte) tablets in the treatment of acute uncomplicated cough among Filipino adults in Cavite. *Acta Medica Philippina, 56*(12). <https://doi.org/10.47895/amp.vi0.2911> Limit: Everyone took the herb, so it cannot show how many would have improved without it. It tested a branded product.
 - Study (overview): Clemen-Pascual, L. M., Macahig, R. A. S., & Rojas, N. R. L. (2022). Comparative toxicity, phytochemistry, and use of 53 Philippine medicinal plants. *Toxicology Reports, 9*, 22–35. <https://doi.org/10.1016/j.toxrep.2021.12.002> Limit: This paper reports the approval but does not contain the trials. Approval of a product does not cover home preparations.
 - Study (lab): Haq, R. U., Shah, A. U., Khan, A. U., Ullah, Z., Khan, H. U., Khan, R. A., & Malik, A. (2012). Antitussive and toxicological evaluation of Vitex negundo. *Natural Product Research, 26*(5), 484–488. <https://doi.org/10.1080/14786419.2010.534472> Limit: Results in mice cannot tell us what happens in people.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Lagundi.html)
 
-### Niyog-niyogan (*Quisqualis indica*)
+### Rangoon creeper (*Quisqualis indica*)
 
 - Steps, intestinal worms: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Study (trial): Shin, D., Zhu, G. Q., Tian, W. J., Ahn, S. T., Jeon, S. H., Cho, H. J., Ha, U. S., Hong, S. H., Lee, J. Y., Kim, S. W., Moon, D. G., & Bae, W. J. (2023). Quisqualis indica extract for men with lower urinary tract symptoms: A randomized, double-blind, placebo-controlled trial. *Investigative and Clinical Urology, 64*(1), 20–30. <https://doi.org/10.4111/icu.20220290> Limit: This did not study worms. We found no indexed human trial on worms in our search.
 - Safety: Ngarmjiratam, N., & Wattanakrai, P. (2016). Photoallergic contact dermatitis caused by Quisqualis indica (Combretum indicum). *Contact Dermatitis, 74*(5), 313–314. <https://doi.org/10.1111/cod.12538>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Niyog.html)
 
-### Sambong (*Blumea balsamifera*)
+### Ngai camphor (*Blumea balsamifera*)
 
 - Steps, kidney stones, to increase urine: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, fever and headache: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -79,36 +79,36 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Study (overview): Pang, Y., Wang, D., Fan, Z., Chen, X., Yu, F., Hu, X., Wang, K., & Yuan, L. (2014). Blumea balsamifera--a phytochemical and pharmacological review. *Molecules, 19*(7), 9453–9477. <https://doi.org/10.3390/molecules19079453> Limit: Mostly laboratory work. PITAHC lists a diuretic effect in the Philippines without naming the study.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Sambong.html)
 
-### Tsaang-gubat (*Carmona retusa*)
+### Fukien tea (*Carmona retusa*)
 
 - Steps, stomach pain: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Study (lab): Villaseñor, I. M., Canlas, A. P., Faustino, K. M., & Plana, K. G. (2004). Evaluation of the bioactivity of triterpene mixture isolated from Carmona retusa (Vahl.) Masam leaves. *Journal of Ethnopharmacology, 92*(1), 53–56. <https://doi.org/10.1016/j.jep.2004.01.017> Limit: Isolated compounds in mice are not the same as a tea taken by a person.
 - Safety: <https://pitahc.gov.ph/herbs-directory/>
 
-### Ulasimang bato (*Peperomia pellucida*)
+### Shiny bush (*Peperomia pellucida*)
 
 - Steps, uric acid, as a salad: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, uric acid, as a boiled drink: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Study (overview): Alves, N. S. F., Setzer, W. N., & da Silva, J. K. R. (2019). The chemistry and biological activities of Peperomia pellucida (Piperaceae): A critical review. *Journal of Ethnopharmacology, 232*, 90–102. <https://doi.org/10.1016/j.jep.2018.12.021> Limit: The authors call important parts questionable or missing. PITAHC lists a clinical gout topic without naming the study.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Pansit.html)
 
-### Yerba buena (*Mentha cordifolia*)
+### Marsh mint (*Mentha cordifolia*)
 
 - Steps, toothache: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, headache: [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/)
 - Steps, body pain: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (trial): Garcia, M. F., & Topacio, C. O. (1985). Clinical screening of "Hierba buena" and "Lagundi" in patients with pain after dental extraction. *The Journal of the Philippine Dental Association, 35*(1), 11–14. <https://pubmed.ncbi.nlm.nih.gov/3869250/> Limit: A listed title is not evidence that it worked.
 
-### Banaba (*Lagerstroemia speciosa*)
+### Queen’s flower (*Lagerstroemia speciosa*)
 
 - Steps, tea for blood sugar, or for trouble urinating: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Banaba.html)
 - Steps, flu, as a sponge bath: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
-- Study (trial): López-Murillo, L. D., González-Ortiz, M., Martínez-Abundis, E., Cortez-Navarrete, M., & Pérez-Rubio, K. G. (2022). Effect of Banaba (Lagerstroemia speciosa) on Metabolic Syndrome, Insulin Sensitivity, and Insulin Secretion. *Journal of Medicinal Food, 25*(2), 177–182. <https://doi.org/10.1089/jmf.2021.0039> Limit: Only 12 people took banaba. The changes reported compare each group with its own starting point.
+- Study (trial): López-Murillo, L. D., González-Ortiz, M., Martínez-Abundis, E., Cortez-Navarrete, M., & Pérez-Rubio, K. G. (2022). Effect of Banaba (Lagerstroemia speciosa) on Metabolic Syndrome, Insulin Sensitivity, and Insulin Secretion. *Journal of Medicinal Food, 25*(2), 177–182. <https://doi.org/10.1089/jmf.2021.0039> Limit: Only 12 people took the herb. The changes reported compare each group with its own starting point.
 - Study (trial): Judy, W. V., Hari, S. P., Stogsdill, W. W., Judy, J. S., Naguib, Y. M., & Passwater, R. (2003). Antidiabetic activity of a standardized extract (Glucosol) from Lagerstroemia speciosa leaves in Type II diabetics. A dose-dependence study. *Journal of Ethnopharmacology, 87*(1), 115–117. <https://doi.org/10.1016/s0378-8741(03)00122-3> Limit: Two weeks is very short, and the abstract does not say how many people took part.
 - Study (overview): Stohs, S. J., Miller, H., & Kaats, G. R. (2012). A review of the efficacy and safety of banaba (Lagerstroemia speciosa L.) and corosolic acid. *Phytotherapy Research, 26*(3), 317–324. <https://doi.org/10.1002/ptr.3664> Limit: No reported side effects does not mean none exist, especially with few long studies.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Banaba.html)
 
-### Guyabano (*Annona muricata*)
+### Soursop (*Annona muricata*)
 
 - Steps, high blood pressure, fever and cramps: [Field survey, Ayta communities, Bataan, 2022](https://nopr.niscpr.res.in/bitstream/123456789/60193/1/IJTK%20Vol.21(3)%20595-604.pdf)
 - Steps, swollen muscles: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -118,7 +118,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Cleret de Langavant, L., Roze, E., Petit, A., Tressières, B., Gharbi-Meliani, A., Chaumont, H., Michel, P. P., Bachoud-Lévi, A. C., Remy, P., Edragas, R., & Lannuzel, A. (2022). Annonaceae Consumption Worsens Disease Severity and Cognitive Deficits in Degenerative Parkinsonism. *Movement Disorders, 37*(12), 2355–2366. <https://doi.org/10.1002/mds.29222>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Guyabano.html)
 
-### Luyang dilaw (*Curcuma longa*)
+### Turmeric (*Curcuma longa*)
 
 - Steps, tea for fever, gas and stomach ache: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Dilaw.html)
 - Steps, aching joints: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -127,9 +127,9 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Halegoua-DeMarzio, D., Navarro, V., Ahmad, J., Avula, B., Barnhart, H., Barritt, A. S., Bonkovsky, H. L., Fontana, R. J., Ghabril, M. S., Hoofnagle, J. H., Khan, I. A., Kleiner, D. E., Phillips, E., Stolz, A., & Vuppalanchi, R. (2023). Liver Injury Associated with Turmeric-A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN]. *The American Journal of Medicine, 136*(2), 200–206. <https://doi.org/10.1016/j.amjmed.2022.09.026>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Dilaw.html)
 
-### Luya (*Zingiber officinale*)
+### Ginger (*Zingiber officinale*)
 
-- Steps, sore throat, cough and hoarseness (salabat): [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Luya.html)
+- Steps, sore throat, cough and hoarseness (ginger tea): [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Luya.html)
 - Steps, sore throat, held in the mouth: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, aching joints and body: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (review): Anh, N. H., Kim, S. J., Long, N. P., Min, J. E., Yoon, Y. C., Lee, E. G., Kim, M., Kim, T. J., Yang, Y. Y., Son, E. Y., Yoon, S. J., Diem, N. C., Kim, H. M., & Kwon, S. W. (2020). Ginger on Human Health: A Comprehensive Systematic Review of 109 Randomized Controlled Trials. *Nutrients, 12*(1). <https://doi.org/10.3390/nu12010157> Limit: Only about four in ten trials were rated high quality. Results for other uses disagreed.
@@ -137,7 +137,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Study (review): Moshfeghinia, R., Salmanpour, N., Ghoshouni, H., Gharedaghi, H., Zare, R., Cramer, H., Heydarirad, G., & Pasalar, M. (2024). Ginger for Pain Management in Primary Dysmenorrhea: A Systematic Review and Meta-Analysis. *Journal of Integrative and Complementary Medicine, 30*(11), 1016–1030. <https://doi.org/10.1089/jicm.2023.0799> Limit: Results varied a lot between studies, and safety was rarely reported.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Luya.html)
 
-### Malunggay (*Moringa oleifera*)
+### Moringa (*Moringa oleifera*)
 
 - Steps, to increase breast milk: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, small cuts and skin eruptions: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -147,7 +147,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Amsler, E., Mahevas, T., Soria, A., & Barbaud, A. (2023). Fixed food eruption to Moringa oleifera. *Contact Dermatitis, 89*(4), 301–302. <https://doi.org/10.1111/cod.14383>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Malunggay.html)
 
-### Oregano (*Coleus amboinicus*)
+### Cuban oregano (*Coleus amboinicus*)
 
 - Steps, cough, as leaf juice: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, cough and colds, as a boiled drink: [Field survey, Albay, 2019](https://journal.bicol-u.edu.ph/assets/journal_pdf/4%20Cajuday%20Banares_21-38.pdf)
@@ -156,7 +156,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Chang, S. L., Chang, Y. C., Yang, C. H., & Hong, H. S. (2005). Allergic contact dermatitis to Plectranthus amboinicus masquerading as chronic leg ulcer. *Contact Dermatitis, 53*(6), 356–357. <https://doi.org/10.1111/j.0105-1873.2005.0592f.x>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Oregano.html)
 
-### Sabila (*Aloe vera*)
+### Aloe vera (*Aloe vera*)
 
 - Steps, minor burns, sunburn and scrapes: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Sabila.html)
 - Steps, hair and scalp: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -164,7 +164,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Bottenberg, M. M., Wall, G. C., Harvey, R. L., & Habib, S. (2007). Oral aloe vera-induced hepatitis. *The Annals of Pharmacotherapy, 41*(10), 1740–1743. <https://doi.org/10.1345/aph.1K132>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Sabila.html)
 
-### Serpentina (*Andrographis paniculata*)
+### Green chiretta (*Andrographis paniculata*)
 
 - Steps, fever, sore throat and colds: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Sinta.html)
 - Study (review): Hu, X. Y., Wu, R. H., Logue, M., Blondel, C., Lai, L. Y. W., Stuart, B., Flower, A., Fei, Y. T., Moore, M., Shepherd, J., Liu, J. P., & Lewith, G. (2017). Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis. *PLOS ONE, 12*(8), e0181780. <https://doi.org/10.1371/journal.pone.0181780> Limit: Many products were mixtures, and few reports said how they were made or checked.
@@ -172,7 +172,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Worakunphanich, W., Thavorncharoensap, M., Youngkong, S., Thadanipon, K., & Thakkinstian, A. (2021). Safety of Andrographis paniculata: A systematic review and meta-analysis. *Pharmacoepidemiology and Drug Safety, 30*(6), 727–739. <https://doi.org/10.1002/pds.5190>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Sinta.html)
 
-### Tanglad (*Cymbopogon citratus*)
+### Lemongrass (*Cymbopogon citratus*)
 
 - Steps, loose bowels and stomach discomfort: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Tanglad.html)
 - Steps, aching back and sprains: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Tanglad.html)
@@ -182,7 +182,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Ekpenyong, C. E., Daniel, N. E., & Antai, A. B. (2015). Effect of lemongrass tea consumption on estimated glomerular filtration rate and creatinine clearance rate. *Journal of Renal Nutrition, 25*(1), 57–66. <https://doi.org/10.1053/j.jrn.2014.08.005>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Tanglad.html)
 
-### Tawa-tawa (*Euphorbia hirta*)
+### Hairy spurge (*Euphorbia hirta*)
 
 - Steps, fever, and by many people for dengue: [Tawa-tawa survey, Acta Medica Philippina, 2018](https://actamedicaphilippina.upm.edu.ph/index.php/acta/article/view/325)
 - Study (review): Perera, S. D., Jayawardena, U. A., & Jayasinghe, C. D. (2018). Potential Use of Euphorbia hirta for Dengue: A Systematic Review of Scientific Evidence. *Journal of Tropical Medicine, 2018*, 2048530. <https://doi.org/10.1155/2018/2048530> Limit: The authors say there are too few studies and ask for well-controlled human trials.
@@ -191,26 +191,26 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: <https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/GatasGatas.html)
 
-### Mayana (*Coleus scutellarioides*)
+### Coleus (*Coleus scutellarioides*)
 
 - Steps, bruises and sprains: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Mayana.html)
 - Steps, headache: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Mayana.html)
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Mayana.html)
 
-### Gumamela (*Hibiscus rosa-sinensis*)
+### Hibiscus (*Hibiscus rosa-sinensis*)
 
 - Steps, boils (pigsa): [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Gumamela.html)
 - Study (before): Maralit Bruan, M. J., & Tianco, E. A. (2019). Efficacy and Safety of 4% Hibiscus rosa-sinensis Leaf Extract Ointment as an Adjunct Treatment to Compression Stockings on the Closure of Venous Leg Ulcers: A Pilot Study. *Wounds, 31*(9), 236–241. <https://pubmed.ncbi.nlm.nih.gov/31298659/> Limit: There was no comparison group, and the stockings alone help. It did not test boils or raw leaves.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Gumamela.html)
 
-### Kakawate (*Gliricidia sepium*)
+### Mother of cacao (*Gliricidia sepium*)
 
 - Steps, scabies (galis): [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, rashes and wounds: [Field survey, Ayta communities, Bataan, 2022](https://nopr.niscpr.res.in/bitstream/123456789/60193/1/IJTK%20Vol.21(3)%20595-604.pdf)
 - Study (review): Pasion, G. C. S., Montilla, L. P., & Genuino, R. F. (2025). Efficacy and Safety of Gliricidia sepium, Senna alata, and Tinospora rumphii in the Treatment of Filipino Patients with Scabies: A Systematic Review and Meta-analysis. *Acta Medica Philippina, 59*(18), 16–37. <https://doi.org/10.47895/amp.vi0.11461> Limit: The trials used prepared ointments and similar products. It has not been compared with permethrin, the usual first choice.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Kakawati.html)
 
-### Makabuhay (*Tinospora crispa*)
+### Tinospora (*Tinospora crispa*)
 
 - Steps, scabies (galis): [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Makabuhay.html)
 - Steps, oil for sore joints: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Makabuhay.html)
@@ -219,13 +219,13 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Huang, W. T., Tu, C. Y., Wang, F. Y., & Huang, S. T. (2019). Literature review of liver injury induced by Tinospora crispa associated with two cases of acute fulminant hepatitis. *Complementary Therapies in Medicine, 42*, 286–291. <https://doi.org/10.1016/j.ctim.2018.11.028>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Makabuhay.html)
 
-### Balbas-pusa (*Orthosiphon aristatus*)
+### Cat’s whiskers (*Orthosiphon aristatus*)
 
 - Steps, difficult urination, gout: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (lab): Wang, Q., Wang, J., Li, N., Liu, J., Zhou, J., Zhuang, P., & Chen, H. (2022). A Systematic Review of Orthosiphon stamineus Benth. in the Treatment of Diabetes and Its Complications. *Molecules, 27*(2). <https://doi.org/10.3390/molecules27020444> Limit: The authors said more study is needed. It does not show that the tea helps people with kidney stones or gout.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/KablingGubat.html)
 
-### Takip-kohol (*Centella asiatica*)
+### Gotu kola (*Centella asiatica*)
 
 - Steps, boils and mumps: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, high fever: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -240,7 +240,7 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Study (review): Rajapakse, S., de Silva, N. L., Weeratunga, P., Rodrigo, C., Sigera, C., & Fernando, S. D. (2019). Carica papaya extract in dengue: a systematic review and meta-analysis. *BMC Complementary and Alternative Medicine, 19*(1), 265. <https://doi.org/10.1186/s12906-019-2678-2> Limit: The evidence was low quality. The authors said it is not enough to judge, and nothing showed that it prevents bleeding, shock or death.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Papaya.html)
 
-### Kamias (*Averrhoa bilimbi*)
+### Bilimbi (*Averrhoa bilimbi*)
 
 - Steps, itchy skin, mumps and pimples: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Kamias.html)
 - Steps, cough: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Kamias.html)
@@ -248,25 +248,25 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Nair, S., George, J., Kumar, S., & Gracious, N. (2014). Acute Oxalate Nephropathy following Ingestion of Averrhoa bilimbi Juice. *Case Reports in Nephrology, 2014*, 240936. <https://doi.org/10.1155/2014/240936>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Kamias.html)
 
-### Siling labuyo (*Capsicum frutescens*)
+### Bird’s eye chili (*Capsicum frutescens*)
 
 - Steps, arthritis and rheumatism: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, colds, in soup: Common household practice, no written source found
 - Study (review): Tshering, G., Posadzki, P., & Kongkaew, C. (2024). Efficacy and safety of topical capsaicin in the treatment of osteoarthritis pain: A systematic review and meta-analysis. *Phytotherapy Research, 38*(7), 3695–3705. <https://doi.org/10.1002/ptr.8223> Limit: The certainty was low to very low. These were measured creams, not crushed chili.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/SilingLabuyo.html)
 
-### Damong-maria (*Artemisia vulgaris*)
+### Mugwort (*Artemisia vulgaris*)
 
 - Steps, cough: [Field survey, Ayta communities, Bataan, 2022](https://nopr.niscpr.res.in/bitstream/123456789/60193/1/IJTK%20Vol.21(3)%20595-604.pdf)
 - Steps, headache: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 
-### Abukado (*Persea americana*)
+### Avocado (*Persea americana*)
 
 - Steps, loose bowels, difficult urination: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, sunburn: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Abukado.html)
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Abukado.html)
 
-### Duhat (*Syzygium cumini*)
+### Java plum (*Syzygium cumini*)
 
 - Steps, sore gums and mouth sores: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Duhat.html)
 - Steps, sore throat and loose bowels: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
@@ -274,13 +274,13 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Safety: Teixeira, C. C., Fuchs, F. D., Weinert, L. S., & Esteves, J. (2006). The efficacy of folk medicines in the management of type 2 diabetes mellitus: results of a randomized controlled trial of Syzygium cumini (L.) Skeels. *Journal of Clinical Pharmacy and Therapeutics, 31*(1), 1–5. <https://doi.org/10.1111/j.1365-2710.2006.00700.x>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Duhat.html)
 
-### Buhok ng mais (*Zea mays*)
+### Corn silk (*Zea mays*)
 
 - Steps, difficult urination: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (review): Shi, S., Li, S., Li, W., & Xu, H. (2019). Corn Silk Tea for Hypertension: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. *Evidence-Based Complementary and Alternative Medicine, 2019*, 2915498. <https://doi.org/10.1155/2019/2915498> Limit: Most trials were poorly done. None replaced medicine with tea, and none tested urine infection or kidney stones.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Mais.html)
 
-### Sibuyas (*Allium cepa*)
+### Onion (*Allium cepa*)
 
 - Steps, colds and sore throat: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Sibuyas.html)
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Sibuyas.html)
@@ -321,48 +321,48 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Steps, burns and scalds: [NHS, burns and scalds](https://www.nhs.uk/conditions/burns-and-scalds/)
 - Safety: <https://www.who.int/news-room/fact-sheets/detail/burns>
 
-### Kalamansi
+### Calamondin
 
-- Steps, warm kalamansi drink for colds: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Kalamansi.html)
+- Steps, warm calamondin drink for colds: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Kalamansi.html)
 - Steps, dry cough, roasted fruit: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Steps, nausea and faintness: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Kalamansi.html)
-- Study (overview): Venkatachalam, K., Charoenphun, N., Srean, P., Yuvanatemiya, V., Pipatpanukul, C., Pakeechai, K., Parametthanuwat, T., & Wongsa, J. (2023). Phytochemicals, Bioactive Properties and Commercial Potential of Calamondin (Citrofortunella microcarpa) Fruits: A Review. *Molecules, 28*(8). <https://doi.org/10.3390/molecules28083401> Limit: We found no trial of kalamansi for cough or colds.
+- Study (overview): Venkatachalam, K., Charoenphun, N., Srean, P., Yuvanatemiya, V., Pipatpanukul, C., Pakeechai, K., Parametthanuwat, T., & Wongsa, J. (2023). Phytochemicals, Bioactive Properties and Commercial Potential of Calamondin (Citrofortunella microcarpa) Fruits: A Review. *Molecules, 28*(8). <https://doi.org/10.3390/molecules28083401> Limit: We found no trial of calamondin for cough or colds.
 - Study (review): Hemilä, H., & Chalker, E. (2013). Vitamin C for preventing and treating the common cold. *The Cochrane Database of Systematic Reviews, 2013*(1), CD000980. <https://doi.org/10.1002/14651858.CD000980.pub4> Limit: Starting it after the cold began did not help consistently. These were vitamin C supplements, not juice.
 - Safety: <https://dermnetnz.org/topics/phytophotodermatitis>
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Kalamansi.html)
 
 ### Honey
 
-- Steps, hot lemon or kalamansi with honey: [NHS, cough](https://www.nhs.uk/symptoms/cough/)
+- Steps, hot lemon or calamondin with honey: [NHS, cough](https://www.nhs.uk/symptoms/cough/)
 - Study (review): Oduwole, O., Udoh, E. E., Oyo-Ita, A., & Meremikwu, M. M. (2018). Honey for acute cough in children. *The Cochrane Database of Systematic Reviews, 4*(4), CD007094. <https://doi.org/10.1002/14651858.CD007094.pub5> Limit: Most children were treated for only one night.
 - Study (review): Abuelgasim, H., Albury, C., & Lee, J. (2021). Effectiveness of honey for symptomatic relief in upper respiratory tract infections: a systematic review and meta-analysis. *BMJ Evidence-Based Medicine, 26*(2), 57–64. <https://doi.org/10.1136/bmjebm-2020-111336> Limit: Few studies compared it with a placebo.
 - Safety: <https://www.nhs.uk/conditions/botulism/>
 
-### Am and lugaw (rice water and porridge)
+### Rice water and porridge
 
 - Steps, upset stomach: Common household practice, no written source found
-- Study (trial): Pizarro, D., Posada, G., Sandi, L., & Moran, J. R. (1991). Rice-based oral electrolyte solutions for the management of infantile diarrhea. *The New England Journal of Medicine, 324*(8), 517–521. <https://doi.org/10.1056/NEJM199102213240802> Limit: Kitchen am does not have measured salts, so the result does not apply to it.
+- Study (trial): Pizarro, D., Posada, G., Sandi, L., & Moran, J. R. (1991). Rice-based oral electrolyte solutions for the management of infantile diarrhea. *The New England Journal of Medicine, 324*(8), 517–521. <https://doi.org/10.1056/NEJM199102213240802> Limit: Rice water made at home does not have measured salts, so the result does not apply to it.
 
-### Green saba banana
+### Green cooking banana
 
 - Steps, loose bowels: Common household practice, no written source found
 - Steps, fever and headache: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (review): Gallo Ruelas, M., Gomez-Herrera, G. P., Noa-Peralta, K. F., Regalado-Palacios, G., Soria-Mamani, M., & Rojas-Armas, J. P. (2024). Role of green banana consumption in the treatment of acute and persistent diarrhea in children: a systematic review and meta-analysis of randomized controlled trials. *European Journal of Pediatrics, 183*(9), 3705–3718. <https://doi.org/10.1007/s00431-024-05679-0> Limit: The children also had usual treatment. It was not tested in adults.
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Saging.html)
 
-### Buko juice
+### Young coconut water
 
 - Steps, difficult urination, thirst: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Study (trial): Saat, M., Singh, R., Sirisinghe, R. G., & Nawawi, M. (2002). Rehydration after exercise with fresh young coconut water, carbohydrate-electrolyte beverage and plain water. *Journal of Physiological Anthropology and Applied Human Science, 21*(2), 93–104. <https://doi.org/10.2114/jpa.21.93> Limit: They were healthy people after exercise. It did not test diarrhea or urine infection.
 
-### Sampalok (tamarind)
+### Tamarind
 
 - Steps, fever drink: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Sampalok.html)
 - Steps, constipation: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Sampalok.html)
 - Steps, cough: [Field survey, Ayta communities, Bataan, 2022](https://nopr.niscpr.res.in/bitstream/123456789/60193/1/IJTK%20Vol.21(3)%20595-604.pdf)
 - Appearance: [StuartXchange](https://www.stuartxchange.org/Sampalok.html)
 
-### Vinegar (suka)
+### Vinegar
 
 - Steps, jellyfish sting: [MedlinePlus, jellyfish stings](https://medlineplus.gov/ency/article/002845.htm)
 - Steps, fever cloth: Common household practice, no written source found
@@ -374,15 +374,15 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Study (trial): Sanu, A., & Eccles, R. (2008). The effects of a hot drink on nasal airflow and symptoms of common cold and flu. *Rhinology, 46*(4), 271–275. <https://pubmed.ncbi.nlm.nih.gov/19145994/> Limit: It did not open the nose when measured, and part may be a placebo effect.
 - Study (lab): Rennard, B. O., Ertl, R. F., Gossman, G. L., Robbins, R. A., & Rennard, S. I. (2000). Chicken soup inhibits neutrophil chemotaxis in vitro. *Chest, 118*(4), 1150–1157. <https://doi.org/10.1378/chest.118.4.1150> Limit: It was not tested in people.
 
-### Tuob or suob (steam)
+### Steam breathing and steam bath
 
 - Steps, a stuffy nose, the safer way: Common household practice, no written source found
-- Steps, how tuob is traditionally done: Common household practice, no written source found
-- Steps, suob after childbirth: [Suob, StuartXchange](https://www.stuartxchange.org/Suob.html)
+- Steps, how steam breathing is traditionally done: Common household practice, no written source found
+- Steps, herbal bath and smoke after childbirth: [Suob, StuartXchange](https://www.stuartxchange.org/Suob.html)
 - Study (review): Singh, M., Singh, M., Jaiswal, N., & Chauhan, A. (2017). Heated, humidified air for the common cold. *The Cochrane Database of Systematic Reviews, 8*(8), CD001728. <https://doi.org/10.1002/14651858.CD001728.pub6> Limit: It tested a machine, not a basin of boiling water.
 - Study (report): Scarborough, A., Scarborough, O., Abdi, H., & Atkins, J. (2021). Steam inhalation: More harm than good? Perspective from a UK burns centre. *Burns, 47*(3), 721–727. <https://doi.org/10.1016/j.burns.2020.08.010> Limit: It counts only people admitted to hospital.
 
-### Punas (lukewarm sponge bath)
+### Lukewarm sponge bath
 
 - Steps, comfort during a fever: Common household practice, no written source found
 - Study (review): Meremikwu, M., & Oyo-Ita, A. (2003). Physical methods for treating fever in children. *The Cochrane Database of Systematic Reviews, 2003*(2), CD004264. <https://doi.org/10.1002/14651858.CD004264> Limit: Shivering was more common. Today the UK health service advises against sponging a child, because fever is a normal response.
@@ -402,11 +402,11 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 ### Coconut oil
 
 - Steps, dry, itchy skin: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
-- Steps, hilot for sore muscles: [Massage precautions, New York State](https://www.op.nysed.gov/professions/massage-therapy/precautions-massagebodywork-therapy)
+- Steps, massage for sore muscles: [Massage precautions, New York State](https://www.op.nysed.gov/professions/massage-therapy/precautions-massagebodywork-therapy)
 - Study (trial): Evangelista, M. T., Abad-Casintahan, F., & Lopez-Villafuerte, L. (2014). The effect of topical virgin coconut oil on SCORAD index, transepidermal water loss, and skin capacitance in mild to moderate pediatric atopic dermatitis: a randomized, double-blind, clinical trial. *International Journal of Dermatology, 53*(1), 100–108. <https://doi.org/10.1111/ijd.12339> Limit: It was one trial, and it did not test infected skin.
 - Study (trial): Agero, A. L., & Verallo-Rowell, V. M. (2004). A randomized double-blind controlled trial comparing extra virgin coconut oil with mineral oil as a moisturizer for mild to moderate xerosis. *Dermatitis, 15*(3), 109–116. <https://doi.org/10.2310/6620.2004.04006> Limit: A small study of mild dryness only.
 
-### Ikmo leaf and warm oil
+### Betel leaf and warm oil
 
 - Steps, cough, or a gassy belly: [Field survey, Santol, La Union, 2017](https://ejbio.imedpub.com/articles/ethnomedicinal-knowledge-of-plants-among-the-indigenouspeoples-of-santol-la-union-philippines.pdf)
 - Safety: <https://www.who.int/news-room/fact-sheets/detail/oral-health>
@@ -427,21 +427,21 @@ Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed 
 - Steps, period cramps: [NHS, period pain](https://www.nhs.uk/symptoms/period-pain/)
 - Study (review): Jo, J., & Lee, S. H. (2018). Heat therapy for primary dysmenorrhea: A systematic review and meta-analysis of its effects on pain relief and quality of life. *Scientific Reports, 8*(1), 16252. <https://doi.org/10.1038/s41598-018-34303-z> Limit: The trials were few and small.
 
-### Ventosa (cupping)
+### Cupping
 
 - Steps, how it is traditionally done: Common household practice, no written source found
 - Study (review): Zhang, Z., Pasapula, M., Wang, Z., Edwards, K., & Norrish, A. (2024). The effectiveness of cupping therapy on low back pain: A systematic review and meta-analysis of randomized control trials. *Complementary Therapies in Medicine, 80*, 103013. <https://doi.org/10.1016/j.ctim.2024.103013> Limit: The studies differed a lot, and people know when they are being cupped, which can change what they report.
 - Safety: <https://www.nccih.nih.gov/health/cupping>
 
-### Tawas (alum)
+### Alum
 
 - Steps, underarm odor, sweaty feet: [Tawas, StuartXchange](https://www.stuartxchange.org/Tawas.html)
 
-### Gugo bark shampoo
+### Vine bark shampoo
 
 - Steps, dandruff: [Philippine Medicinal Plants, StuartXchange](https://www.stuartxchange.org/Gugo.html)
 
-### Suyod (fine comb for lice)
+### Fine comb for lice
 
 - Steps, head lice and nits: [NHS, head lice and nits](https://www.nhs.uk/conditions/head-lice-and-nits/)
 

@@ -127,13 +127,13 @@ function summary(state, l, when) {
 }
 
 const fold = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
-function findPlants(q, topic = "", list = DATA.plants) {
+function findPlants(q, topic = "", list = DATA.plants, l = 0) {
   const words = fold(q).split(" ").filter(Boolean);
   return list.filter((p) => {
     const text = fold([p.name, p.latin, p.also].flat().join(" "));
     const tight = text.replace(/ /g, "");
     return (!topic || p.topics.includes(topic)) && words.every((w) => text.includes(w) || tight.includes(w));
-  }).sort((a, b) => [a.name].flat()[0].localeCompare([b.name].flat()[0]));
+  }).sort((a, b) => a.name[l].localeCompare(b.name[l]));
 }
 // area is "City Cebu City" style id: city, or city|barangay.
 // area: "Province" or "Province|City"

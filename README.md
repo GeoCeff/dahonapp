@@ -2,7 +2,7 @@
 
 A companion for one clinic visit, in Filipino, Cebuano and English: tell your story, read about a plant, find a place, show a summary, then keep the prescription straight. Built by Geo and Jay Loyd for the E-Konsulta Christmas Hackathon 2026.
 
-**[Open the live site](https://dahonapp.vercel.app/)** ([mirror](https://geoceff.github.io/dahon-demo/)) · [Slides](docs/Dahon.pdf) · [Demo script](docs/PRESENT.md) · [Sources](docs/SOURCES.md)
+**[Open the live site](https://dahonapp.vercel.app/)** · [Slides](docs/Dahon.pdf) · [Demo script](docs/PRESENT.md) · [Sources](docs/SOURCES.md)
 
 | Home | Pictured steps | For the doctor | Map |
 |---|---|---|---|
@@ -19,7 +19,7 @@ We have not measured whether it saves time or improves care. That is what we wan
 ## Try it in two minutes
 
 1. Open the site and tap **Try Mika's example**. Mika is invented.
-2. Open **Remedies**, then **Lagundi**, to see the steps, studies and safety notes.
+2. Open **Remedies** and search **lagundi** (five-leaved chaste tree) to see the steps, studies and safety notes.
 3. Open the summary and show it as the doctor would see it. Switch the language at the top.
 4. Open **Medicines** and use Mika's prescription. The unclear one cannot become a schedule.
 
@@ -36,7 +36,7 @@ Please use invented details only while judging.
 ## Privacy
 
 - Notes save automatically in the visitor's browser, AES-256-GCM encrypted. The browser holds the key and will not reveal it, but anyone using that same browser can open Dahon and read them. **Clear and start fresh** deletes the notes and the key. An optional passphrase (PBKDF2-SHA-256, 600,000 rounds) adds a lock after five idle minutes and cannot be recovered.
-- There is no account, analytics, health-data server or AI model. The host, Vercel or GitHub Pages, sees visitor IP addresses.
+- There is no account, analytics, health-data server or AI model. The host, Vercel, sees visitor IP addresses.
 - Only the map contacts another service. OpenFreeMap sees the internet address and the map area viewed. Map code never reads answers or medicines.
 - Location is asked for only after an explanation, kept in memory, and shared in directions only if ticked.
 - Exports, printouts and the clipboard leave the app's control. Calendar files name no medicine. Someone with the unlocked device, or a malicious browser extension, can read what is on screen.

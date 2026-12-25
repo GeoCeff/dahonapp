@@ -28,7 +28,7 @@ const SCABIES = ["scabies: a 2025 review", "Pasion et al., Acta Medica Philippin
 const STRAINED = ["Let it cool, then strain it.", "Palamigin, saka salain.", "Pabugnawa, dayon salaa."];
 plants.push(
   {
-    id: "mayana", name: "Mayana", latin: "Coleus scutellarioides", also: "coleus, painted nettle, lapunaya", extra: true, tier: "none", topics: ["pain", "skin"],
+    id: "mayana", name: ["Coleus", "Mayana", "Mayana"], latin: "Coleus scutellarioides", also: "coleus, painted nettle, lapunaya", extra: true, tier: "none", topics: ["pain", "skin"],
     about: ["A soft garden plant grown for its leaves, which come in red, purple, green and yellow with toothed edges. The flowers are small and pale violet.", "Malambot na halamang panghardin na itinatanim dahil sa dahong pula, lila, berde at dilaw na may ngipin ang gilid. Maliit at maputlang lila ang bulaklak.", "Humok nga tanom sa tanaman nga gitanom tungod sa dahon nga pula, lila, lunhaw ug dalag nga may ngipon ang daplin. Gagmay ug luspad nga lila ang bulak."],
     use: ["Pounded leaves are a common home answer to bruises, sprains and headache.", "Karaniwang ipinapatong ang dinikdik na dahon sa pasa, pilay at masakit na ulo.", "Kasagarang ibutang ang dinukdok nga dahon sa bun-og, piang ug labad sa ulo."],
     how: [
@@ -40,10 +40,10 @@ plants.push(
       [["Headache", "Sakit ng ulo", "Labad sa ulo"], "skin", "mayana", [POUND,
         ["Lay them on the temples or the back of the neck while resting.", "Ipatong sa sentido o batok habang nagpapahinga.", "Ibutang sa dungan-dungan o tangkugo samtang nagpahulay."]]]],
     studies: [],
-    safety: ["Some people drop the juice in sore eyes. Do not. Anything unsterile in the eye can cause a serious infection. The leaves are also recorded as used to end a pregnancy, so do not drink mayana when pregnant.", "May nagpapatak ng katas sa masakit na mata. Huwag itong gawin. Maaaring magdulot ng malalang impeksiyon ang anumang hindi sterile sa mata. May tala ring ginamit ang dahon para ihinto ang pagbubuntis, kaya huwag uminom ng mayana kapag buntis.", "May uban nga magpatulo sa duga sa sakit nga mata. Ayaw kini buhata. Ang bisan unsang dili sterile sa mata makahatag og grabe nga impeksiyon. Natala pod nga gigamit ang dahon aron hunongon ang pagmabdos, busa ayaw pag-inom og mayana kon mabdos."],
+    safety: ["Some people drop the juice in sore eyes. Do not. Anything unsterile in the eye can cause a serious infection. The leaves are also recorded as used to end a pregnancy, so do not drink coleus when pregnant.", "May nagpapatak ng katas sa masakit na mata. Huwag itong gawin. Maaaring magdulot ng malalang impeksiyon ang anumang hindi sterile sa mata. May tala ring ginamit ang dahon para ihinto ang pagbubuntis, kaya huwag uminom ng mayana kapag buntis.", "May uban nga magpatulo sa duga sa sakit nga mata. Ayaw kini buhata. Ang bisan unsang dili sterile sa mata makahatag og grabe nga impeksiyon. Natala pod nga gigamit ang dahon aron hunongon ang pagmabdos, busa ayaw pag-inom og mayana kon mabdos."],
   },
   {
-    id: "gumamela", name: "Gumamela", latin: "Hibiscus rosa-sinensis", also: "hibiscus, tapulanga, antulanga, kayanga", extra: true, tier: "trial", topics: ["skin"],
+    id: "gumamela", name: ["Hibiscus", "Gumamela", "Gumamela"], latin: "Hibiscus rosa-sinensis", also: "hibiscus, tapulanga, antulanga, kayanga", extra: true, tier: "trial", topics: ["skin"],
     about: ["A garden shrub with glossy toothed leaves and large, showy flowers with one long central stalk. Crushed buds and leaves turn slippery.", "Palumpong sa hardin na makintab at may ngipin ang dahon at malalaki ang bulaklak na may isang mahabang tangkay sa gitna. Dumudulas ang dinurog na buko at dahon.", "Kahoykahoy sa tanaman nga sinaw ug may ngipon ang dahon ug dagko ang bulak nga may usa ka taas nga tukon sa tunga. Modanglog ang dinugmok nga putot ug dahon."],
     use: ["Flower buds and leaves are pounded to a slippery paste and laid on boils and swellings.", "Dinidikdik ang buko ng bulaklak at dahon hanggang madulas at ipinapatong sa pigsa at pamamaga.", "Dukdokon ang putot sa bulak ug dahon hangtod modanglog ug ibutang sa hubag ug hupong."],
     how: [[["Boils (pigsa)", "Pigsa", "Hubag nga may nana"], "skin", "gumamela", [
@@ -55,10 +55,10 @@ plants.push(
       ["12 people in the Philippines with leg ulcers from poor veins. A 4% leaf ointment plus compression stockings.", "12 tao sa Pilipinas na may sugat sa binti dahil sa ugat. Ointment na 4% dahon at compression stockings.", "12 ka tawo sa Pilipinas nga may samad sa batiis tungod sa ugat. Ointment nga 4% dahon ug compression stockings."],
       ["Ulcers closed within 12 weeks in 10 of them.", "Sa 10 sa kanila, nagsara ang sugat sa loob ng 12 linggo.", "Sa 10 kanila, misira ang samad sulod sa 12 ka semana."],
       ["There was no comparison group, and the stockings alone help. It did not test boils or raw leaves.", "Walang pinaghambingang grupo, at nakatutulong na mismo ang stockings. Hindi sinubok ang pigsa o hilaw na dahon.", "Walay grupong gikatandian, ug makatabang na ang stockings mismo. Wala sulayi ang hubag o hilaw nga dahon."]]],
-    safety: ["A boil on the face, one that keeps growing, a fever, or diabetes needs a clinic. Avoid drinking gumamela when pregnant, because it has been used to bring on bleeding.", "Kailangan ng klinika ang pigsa sa mukha, lumalaking pigsa, may lagnat, o may diyabetis. Huwag uminom ng gumamela kapag buntis dahil ginagamit ito para magpadugo.", "Kinahanglan og klinika ang hubag sa nawong, nagkadako nga hubag, may hilanat, o may diabetes. Ayaw pag-inom og gumamela kon mabdos kay gigamit kini aron magpadugo."],
+    safety: ["A boil on the face, one that keeps growing, a fever, or diabetes needs a clinic. Avoid drinking hibiscus when pregnant, because it has been used to bring on bleeding.", "Kailangan ng klinika ang pigsa sa mukha, lumalaking pigsa, may lagnat, o may diyabetis. Huwag uminom ng gumamela kapag buntis dahil ginagamit ito para magpadugo.", "Kinahanglan og klinika ang hubag sa nawong, nagkadako nga hubag, may hilanat, o may diabetes. Ayaw pag-inom og gumamela kon mabdos kay gigamit kini aron magpadugo."],
   },
   {
-    id: "kakawate", name: "Kakawate", latin: "Gliricidia sepium", also: "kakawati, madre de cacao, mother of cacao", extra: true, tier: "review", topics: ["skin", "pain"],
+    id: "kakawate", name: ["Mother of cacao", "Kakawate", "Kakawate"], latin: "Gliricidia sepium", also: "kakawati, madre de cacao, mother of cacao", extra: true, tier: "review", topics: ["skin", "pain"],
     about: ["A small tree often planted as a living fence. It has rows of soft oval leaflets with a strong smell, and sprays of pink flowers on bare branches in the dry season.", "Maliit na punong madalas gawing buhay na bakod. May hanay ng malambot na biluhabang dahon na matapang ang amoy, at rosas na bulaklak sa hubad na sanga tuwing tag-araw.", "Gamay nga kahoy nga kasagaran himoong buhi nga koral. May laray sa humok nga dahon nga kusog ang baho, ug rosas nga bulak sa hubo nga sanga sa ting-init."],
     use: ["Leaf juice is a well-known village remedy for scabies (galis), in people and in animals.", "Kilalang lunas sa baryo ang katas ng dahon para sa galis, sa tao at sa hayop.", "Ilado nga tambal sa baryo ang duga sa dahon para sa nuka (galis), sa tawo ug sa hayop."],
     how: [
@@ -71,13 +71,13 @@ plants.push(
         ["The people surveyed crush the leaves and put them on the skin.", "Dinidikdik ng mga sinurbey ang dahon at ipinapatong sa balat.", "Dukdokon sa mga gisurbey ang dahon ug ibutang sa panit."],
         ["Wash wounds with clean running water instead. Raw leaves can carry germs.", "Sa sugat, malinis na umaagos na tubig ang gamitin. May mikrobyo ang hilaw na dahon.", "Sa samad, limpyo nga nagdagayday nga tubig ang gamita. May kagaw ang hilaw nga dahon."]]]],
     studies: [["review", 2025, SCABIES[1], SCABIES[2],
-      ["Trials in Filipino patients with scabies. Kakawate was compared with 5% sulfur, a standard treatment, in 85 people.", "Mga trial sa mga Pilipinong may galis. Inihambing ang kakawate sa 5% sulfur, isang karaniwang gamot, sa 85 tao.", "Mga trial sa mga Pilipino nga may nuka. Gitandi ang kakawate sa 5% sulfur, usa ka naandang tambal, sa 85 ka tawo."],
-      ["Kakawate was probably as good as sulfur at clearing the skin. No serious harm was reported.", "Malamang na kasinghusay ng sulfur ang kakawate sa paglinis ng balat. Walang naiulat na malalang pinsala.", "Lagmit parehas kaayo sa sulfur ang kakawate sa pagpahawa sa nuka. Walay nataho nga grabe nga kadaot."],
+      ["Trials in Filipino patients with scabies. Mother of cacao was compared with 5% sulfur, a standard treatment, in 85 people.", "Mga trial sa mga Pilipinong may galis. Inihambing ang kakawate sa 5% sulfur, isang karaniwang gamot, sa 85 tao.", "Mga trial sa mga Pilipino nga may nuka. Gitandi ang kakawate sa 5% sulfur, usa ka naandang tambal, sa 85 ka tawo."],
+      ["Mother of cacao was probably as good as sulfur at clearing the skin. No serious harm was reported.", "Malamang na kasinghusay ng sulfur ang kakawate sa paglinis ng balat. Walang naiulat na malalang pinsala.", "Lagmit parehas kaayo sa sulfur ang kakawate sa pagpahawa sa nuka. Walay nataho nga grabe nga kadaot."],
       ["The trials used prepared ointments and similar products. It has not been compared with permethrin, the usual first choice.", "Inihandang ointment at katulad na produkto ang ginamit. Hindi pa naihambing sa permethrin na karaniwang unang gamot.", "Giandam nga ointment ug susamang produkto ang gigamit. Wala pa matandi sa permethrin nga naandang unang tambal."]]],
     safety: ["Use it on the skin only. The seeds, bark and leaves are used as rat poison in some countries, so never drink it.", "Sa balat lang gamitin. Ginagawang lason sa daga ang buto, balat at dahon sa ilang bansa, kaya huwag itong inumin.", "Sa panit ra gamiton. Himoong hilo sa ilaga ang liso, panit ug dahon sa ubang nasod, busa ayaw gyud kini imna."],
   },
   {
-    id: "makabuhay", name: "Makabuhay", latin: "Tinospora crispa", also: "panyawan, paliaban, Tinospora rumphii", extra: true, tier: "review", topics: ["skin", "pain"],
+    id: "makabuhay", name: ["Tinospora", "Makabuhay", "Makabuhay"], latin: "Tinospora crispa", also: "panyawan, paliaban, Tinospora rumphii", extra: true, tier: "review", topics: ["skin", "pain"],
     about: ["A climbing vine with heart-shaped leaves and a bumpy, juicy stem that is extremely bitter. A cut piece of stem can stay alive for months.", "Gumagapang na baging na hugis-puso ang dahon at bukol-bukol at makatas ang tangkay na napakapait. Buhay pa rin nang ilang buwan ang pinutol na tangkay.", "Mokatkat nga bagon nga korteng kasingkasing ang dahon ug bukoon ug dugaon ang punoan nga pait kaayo. Buhi gihapon og pipila ka bulan ang giputol nga punoan."],
     use: ["The stem is rubbed on scabies and other itchy skin, or steeped in coconut oil for sore joints.", "Ipinapahid ang tangkay sa galis at makating balat, o ibinababad sa langis ng niyog para sa masakit na kasukasuan.", "Ipahid ang punoan sa nuka ug katol nga panit, o ihumol sa lana sa lubi para sa sakit nga lutahan."],
     how: [
@@ -91,18 +91,18 @@ plants.push(
         ["Rub a little on the sore joint. Keep it away from cuts and eyes.", "Ipahid nang kaunti sa masakit na kasukasuan. Ilayo sa sugat at mata.", "Ipahid og gamay sa sakit nga lutahan. Ipalayo sa samad ug mata."]]]],
     studies: [
       ["review", 2025, SCABIES[1], SCABIES[2],
-        ["Trials in Filipino patients with scabies. Makabuhay lotion was compared with crotamiton in 131 people and with a placebo in 71.", "Mga trial sa mga Pilipinong may galis. Inihambing ang losyong makabuhay sa crotamiton sa 131 tao at sa placebo sa 71.", "Mga trial sa mga Pilipino nga may nuka. Gitandi ang losyon nga makabuhay sa crotamiton sa 131 ka tawo ug sa placebo sa 71."],
+        ["Trials in Filipino patients with scabies. Tinospora lotion was compared with crotamiton in 131 people and with a placebo in 71.", "Mga trial sa mga Pilipinong may galis. Inihambing ang losyong makabuhay sa crotamiton sa 131 tao at sa placebo sa 71.", "Mga trial sa mga Pilipino nga may nuka. Gitandi ang losyon nga makabuhay sa crotamiton sa 131 ka tawo ug sa placebo sa 71."],
         ["The results were too uncertain to say whether it works.", "Masyadong hindi tiyak ang resulta para masabing mabisa ito.", "Dili igo ka sigurado ang resulta aron maingon nga epektibo kini."],
         ["The certainty was very low.", "Napakababa ng katiyakan.", "Ubos kaayo ang kasiguroan."]],
       ["report", 2019, "Huang et al., Complementary Therapies in Medicine", "10.1016/j.ctim.2018.11.028",
         ["Two people with sudden severe liver failure after long use of Tinospora crispa.", "Dalawang taong biglang nagkaroon ng malalang pagpalya ng atay matapos ang matagal na paggamit ng Tinospora crispa.", "Duha ka tawo nga kalit nga grabe nga napakyas ang atay human sa dugay nga paggamit sa Tinospora crispa."],
         ["The authors linked the illness to swallowing this plant.", "Iniugnay ng mga may-akda ang sakit sa pag-inom ng halamang ito.", "Gilambigit sa mga tagsulat ang sakit sa pag-inom niini nga tanom."],
         ["Case reports cannot show how often this happens.", "Hindi masasabi ng ganitong ulat kung gaano ito kadalas.", "Dili masulti sa ingon niini nga report kon unsa kini kasubsob."]]],
-    safety: ["Do not drink makabuhay or take it as capsules. It has been linked with severe liver damage. Yellow eyes, dark urine or strong tiredness after taking it needs a hospital.", "Huwag inumin ang makabuhay o kunin bilang kapsula. Iniugnay ito sa malalang pinsala sa atay. Kailangan ng ospital kung manilaw ang mata, umitim ang ihi o sobrang manghina matapos uminom.", "Ayaw imna ang makabuhay o tumara isip kapsula. Gilambigit kini sa grabe nga kadaot sa atay. Kinahanglan og ospital kon madalag ang mata, moitom ang ihi o maluya kaayo human kini imnon."],
+    safety: ["Do not drink tinospora or take it as capsules. It has been linked with severe liver damage. Yellow eyes, dark urine or strong tiredness after taking it needs a hospital.", "Huwag inumin ang makabuhay o kunin bilang kapsula. Iniugnay ito sa malalang pinsala sa atay. Kailangan ng ospital kung manilaw ang mata, umitim ang ihi o sobrang manghina matapos uminom.", "Ayaw imna ang makabuhay o tumara isip kapsula. Gilambigit kini sa grabe nga kadaot sa atay. Kinahanglan og ospital kon madalag ang mata, moitom ang ihi o maluya kaayo human kini imnon."],
     safetyId: "10.1016/j.ctim.2018.11.028",
   },
   {
-    id: "balbas", name: "Balbas-pusa", latin: "Orthosiphon aristatus", also: "kabling-gubat, cat’s whiskers, Java tea", extra: true, tier: "none", topics: ["urine", "uric"],
+    id: "balbas", name: ["Cat’s whiskers", "Balbas-pusa", "Balbas-pusa"], latin: "Orthosiphon aristatus", also: "kabling-gubat, cat’s whiskers, Java tea", extra: true, tier: "none", topics: ["urine", "uric"],
     about: ["An upright herb with pointed leaves and white or pale violet flowers. Long thin threads stick out of each flower like a cat’s whiskers.", "Nakatayong halaman na matulis ang dahon at puti o maputlang lila ang bulaklak. May mahahabang hibla ang bawat bulaklak na parang balbas ng pusa.", "Nagtindog nga tanom nga talinis ang dahon ug puti o luspad nga lila ang bulak. May taas nga lanot ang matag bulak nga morag bungot sa iring."],
     use: ["The leaves are boiled as a tea to pass more urine, and for gout and kidney trouble.", "Pinakukuluan ang dahon bilang tsaa para makaihi, at para sa gout at problema sa kidney.", "Pabukalan ang dahon isip tsa aron makaihi, ug para sa gout ug problema sa kidney."],
     how: [[["Difficult urination, gout", "Hirap na pag-ihi, gout", "Lisod nga pagpangihi, gout"], "drink", "launion", [WASHLEAF,
@@ -115,7 +115,7 @@ plants.push(
     safety: ["Fever, back pain, blood in the urine or no urine at all needs a doctor. Ask first if you have kidney or heart disease or take medicine for blood pressure or diabetes.", "Kailangan ng doktor kung may lagnat, sakit sa likod, dugo sa ihi o hindi makaihi. Magtanong muna kung may sakit sa kidney o puso, o umiinom ng gamot sa altapresyon o diyabetis.", "Kinahanglan og doktor kon may hilanat, sakit sa likod, dugo sa ihi o dili makaihi. Pangutana una kon may sakit sa kidney o kasingkasing, o nag-inom og tambal sa alta-presyon o diabetes."],
   },
   {
-    id: "takip", name: "Takip-kohol", latin: "Centella asiatica", also: "gotu kola, takip-kuhol, yahong-yahong", extra: true, tier: "review", topics: ["skin", "urine"],
+    id: "takip", name: ["Gotu kola", "Takip-kohol", "Takip-kohol"], latin: "Centella asiatica", also: "gotu kola, takip-kuhol, yahong-yahong", extra: true, tier: "review", topics: ["skin", "urine"],
     about: ["A low, creeping plant with round, scalloped leaves shaped like little fans or coins. It spreads by runners on damp ground and rice field edges.", "Mababa at gumagapang na halaman na bilog at kulot ang gilid ng dahon, parang maliit na pamaypay o barya. Kumakalat sa mamasa-masang lupa at pilapil.", "Mubo ug mokamang nga tanom nga lingin ug kulot ang daplin sa dahon, morag gamayng paypay o sensilyo. Mokatag sa basa-basa nga yuta ug pilapil."],
     use: ["Crushed leaves are put on boils and swellings. The leaves are also laid on the forehead for fever and boiled as a tea.", "Ipinapatong ang dinurog na dahon sa pigsa at pamamaga. Inilalagay din ang dahon sa noo para sa lagnat at pinakukuluan bilang tsaa.", "Ibutang ang dinugmok nga dahon sa hubag ug hupong. Ibutang pod ang dahon sa agtang para sa hilanat ug pabukalan isip tsa."],
     how: [
@@ -134,9 +134,9 @@ plants.push(
     safety: ["Wild plants near rice fields can carry parasites and farm chemicals, so do not eat them raw. Ask first if you have liver disease. Fever for more than 2 days needs a check for dengue.", "Maaaring may parasito at kemikal ang ligaw na halaman sa palayan, kaya huwag kainin nang hilaw. Magtanong muna kung may sakit sa atay. Ipasuri sa dengue ang lagnat na lampas 2 araw.", "Ang ihalas nga tanom duol sa basakan mahimong may parasito ug kemikal, busa ayaw kan-a nga hilaw. Pangutana una kon may sakit sa atay. Ipasusi sa dengue ang hilanat nga lapas sa 2 ka adlaw."],
   },
   {
-    id: "papaya", name: "Papaya", latin: "Carica papaya", also: "kapayas, tapayas, pawpaw", extra: true, tier: "review", topics: ["stomach", "fever"],
+    id: "papaya", name: ["Papaya", "Papaya", "Papaya"], latin: "Carica papaya", also: "kapayas, tapayas, pawpaw", extra: true, tier: "review", topics: ["stomach", "fever"],
     about: ["A soft-trunked tree with a crown of large, deeply cut leaves on long hollow stalks. The fruit hangs close to the trunk, green at first and orange inside when ripe.", "Punong malambot ang katawan na may malalaking dahong malalim ang hiwa sa mahahabang hungkag na tangkay. Nakadikit sa puno ang bunga, berde muna at kahel ang loob kapag hinog.", "Kahoy nga humok ang punoan nga may dagkong dahon nga lawom og hiwa sa taas nga hungaw nga sagay. Duol sa punoan ang bunga, lunhaw una ug orange ang sulod kon hinog."],
-    use: ["Ripe papaya is eaten for constipation. The leaves are widely boiled or juiced for dengue, and the green fruit goes into tinola.", "Kinakain ang hinog na papaya para sa tibi. Pinakukuluan o kinakatas ng marami ang dahon para sa dengue, at inilalagay sa tinola ang hilaw na bunga.", "Kan-on ang hinog nga kapayas para sa kalisod sa pagkalibang. Pabukalan o pug-on sa daghan ang dahon para sa dengue, ug ibutang sa tinola ang hilaw nga bunga."],
+    use: ["Ripe papaya is eaten for constipation. The leaves are widely boiled or juiced for dengue, and the green fruit goes into chicken ginger soup.", "Kinakain ang hinog na papaya para sa tibi. Pinakukuluan o kinakatas ng marami ang dahon para sa dengue, at inilalagay sa tinola ang hilaw na bunga.", "Kan-on ang hinog nga kapayas para sa kalisod sa pagkalibang. Pabukalan o pug-on sa daghan ang dahon para sa dengue, ug ibutang sa tinola ang hilaw nga bunga."],
     how: [
       [["Constipation", "Tibi", "Kalisod sa pagkalibang"], "eat", "papaya", [
         ["Wash a ripe papaya, peel it and take out the seeds.", "Hugasan ang hinog na papaya, balatan at alisin ang buto.", "Hugasi ang hinog nga kapayas, paniti ug kuhaa ang liso."],
@@ -153,7 +153,7 @@ plants.push(
     safety: ["Bad stomach pain, vomiting, bleeding gums, or cold and restless in dengue means go to a hospital at once. Pregnant women should avoid green papaya sap and leaf drinks. People with a latex allergy can react to papaya.", "Kapag may dengue at matindi ang sakit ng tiyan, nagsusuka, dumudugo ang gilagid, o nanlalamig at balisa, pumunta agad sa ospital. Iwasan ng buntis ang dagta ng hilaw na papaya at inuming dahon. Maaaring mag-react sa papaya ang may allergy sa latex.", "Kon may dengue ug grabe ang sakit sa tiyan, nagsuka, nagdugo ang lagos, o bugnaw ug dili mahimutang, adto dayon sa ospital. Likayan sa mabdos ang tagok sa hilaw nga kapayas ug ilimnon nga dahon. Mahimong mo-react sa kapayas ang may allergy sa latex."],
   },
   {
-    id: "kamias", name: "Kamias", latin: "Averrhoa bilimbi", also: "iba, bilimbi, pias, cucumber tree", extra: true, tier: "none", topics: ["skin", "cough", "fever"],
+    id: "kamias", name: ["Bilimbi", "Kamias", "Kamias"], latin: "Averrhoa bilimbi", also: "iba, bilimbi, pias, cucumber tree", extra: true, tier: "none", topics: ["skin", "cough", "fever"],
     about: ["A small tree with small, sour, cucumber-shaped green fruit that grows straight from the trunk and branches, with dark red flowers beside it.", "Maliit na puno na may maliit, maasim at hugis-pipinong berdeng bunga na tumutubo mismo sa katawan at sanga, katabi ang maitim na pulang bulaklak.", "Gamay nga kahoy nga gagmay, aslom ug korteng pipino ang lunhaw nga bunga nga motubo mismo sa punoan ug sanga, tapad sa itom-pula nga bulak."],
     use: ["The leaves are mashed to a paste for itchy skin, and the sour fruit is made into a syrup drink for fever.", "Dinidikdik ang dahon para sa makating balat, at ginagawang inuming may arnibal ang maasim na bunga para sa lagnat.", "Dukdokon ang dahon para sa katol nga panit, ug himoong tam-is nga ilimnon ang aslom nga bunga para sa hilanat."],
     how: [
@@ -164,16 +164,16 @@ plants.push(
         ["The page records 40 grams of the flowers steeped in a pint (about 2 cups) of boiling water.", "Nakatala sa pahina ang 40 gramo ng bulaklak na ibinabad sa isang pint (mga 2 tasa) ng kumukulong tubig.", "Natala sa panid ang 40 gramos nga bulak nga gihumol sa usa ka pint (mga 2 ka tasa) nga nagbukal nga tubig."], STRAINED,
         ["It is drunk as a tea. People with kidney trouble should not try it.", "Iniinom ito bilang tsaa. Huwag subukan ng may problema sa kidney.", "Imnon kini isip tsa. Ayaw sulayi sa may problema sa kidney."]]]],
     studies: [["report", 2014, "Nair et al., Case Reports in Nephrology", "10.1155/2014/240936",
-      ["Two people who drank kamias juice.", "Dalawang taong uminom ng katas ng kamias.", "Duha ka tawo nga miinom og duga sa kamias."],
+      ["Two people who drank bilimbi juice.", "Dalawang taong uminom ng katas ng kamias.", "Duha ka tawo nga miinom og duga sa kamias."],
       ["Their kidneys suddenly failed because of oxalate, an acid in the fruit. Both recovered, and one needed dialysis.", "Biglang pumalya ang kanilang kidney dahil sa oxalate, isang asido sa bunga. Gumaling ang dalawa, at isa ang na-dialysis.", "Kalit nga napakyas ang ilang kidney tungod sa oxalate, usa ka asido sa bunga. Naayo ang duha, ug ang usa gi-dialysis."],
       ["Only two cases, but other reports describe the same harm.", "Dalawang kaso lang, pero may iba pang ulat ng ganitong pinsala.", "Duha ra ka kaso, apan may uban pang report sa susamang kadaot."]]],
     safety: ["Do not drink the pure juice. A few pieces in sinigang is not the same as a glass of juice, which can shut down the kidneys. Avoid it altogether with kidney disease or kidney stones.", "Huwag inumin ang purong katas. Iba ang ilang pirasong kamias sa sinigang sa isang basong katas na maaaring magpatigil sa kidney. Iwasan nang tuluyan kung may sakit o bato sa kidney.", "Ayaw imna ang purong duga. Lahi ang pipila ka buok sa sinigang sa usa ka baso nga duga nga makapahunong sa kidney. Likayi gyud kon may sakit o bato sa kidney."],
     safetyId: "10.1155/2014/240936",
   },
   {
-    id: "sili", name: "Siling labuyo", latin: "Capsicum frutescens", also: "chili, bird’s eye chili, sili kulikot, katumbal", extra: true, tier: "review", topics: ["pain", "cough"],
+    id: "sili", name: ["Bird’s eye chili", "Siling labuyo", "Siling labuyo"], latin: "Capsicum frutescens", also: "chili, bird’s eye chili, sili kulikot, katumbal", extra: true, tier: "review", topics: ["pain", "cough"],
     about: ["A small bush with soft pointed leaves and tiny, very hot fruit that points up and turns red when ripe.", "Maliit na halaman na malambot at matulis ang dahon at maliliit at napakaanghang ang bungang nakaturo pataas, pula kapag hinog.", "Gamay nga tanom nga humok ug talinis ang dahon ug gagmay ug halang kaayo ang bunga nga nagtudlo pataas, pula kon hinog."],
-    use: ["The fruit is mixed with oil and rubbed on aching joints, where it feels hot. The leaves go into tinola when someone is sick.", "Hinahalo ang bunga sa langis at ipinapahid sa masakit na kasukasuan, kung saan mainit ito sa pakiramdam. Inilalagay ang dahon sa tinola kapag may maysakit.", "Isagol ang bunga sa lana ug ipahid sa sakit nga lutahan, diin init kini sa pamati. Ibutang ang dahon sa tinola kon naay masakiton."],
+    use: ["The fruit is mixed with oil and rubbed on aching joints, where it feels hot. The leaves go into chicken ginger soup when someone is sick.", "Hinahalo ang bunga sa langis at ipinapahid sa masakit na kasukasuan, kung saan mainit ito sa pakiramdam. Inilalagay ang dahon sa tinola kapag may maysakit.", "Isagol ang bunga sa lana ug ipahid sa sakit nga lutahan, diin init kini sa pamati. Ibutang ang dahon sa tinola kon naay masakiton."],
     how: [
       [["Arthritis and rheumatism", "Rayuma at arthritis", "Rayuma ug arthritis"], "skin", "launion", [
         ["The people surveyed crush the leaves and rub them on with coconut oil until the skin feels warm.", "Dinidikdik ng mga sinurbey ang dahon at ipinapahid kasama ng langis ng niyog hanggang uminit ang balat.", "Dukdokon sa mga gisurbey ang dahon ug ipahid uban sa lana sa lubi hangtod moinit ang panit."], PATCH,
@@ -181,7 +181,7 @@ plants.push(
         ["Do not cover it with a heating pad or tight bandage. That can burn.", "Huwag takpan ng heating pad o mahigpit na benda. Maaaring makapaso.", "Ayaw taboni og heating pad o hugot nga benda. Makapaso kini."]]],
       [["Colds, in soup", "Sipon, sa sabaw", "Sip-on, sa sabaw"], "eat", "home", [
         ["Pick the leaves off the stems and wash them.", "Himayin ang dahon mula sa tangkay at hugasan.", "Himaya ang dahon gikan sa punoan ug hugasi."],
-        ["Stir them into hot tinola or lugaw in the last minute.", "Ihalo sa mainit na tinola o lugaw sa huling minuto.", "Isagol sa init nga tinola o lugaw sa kataposang minuto."],
+        ["Stir them into hot soup or rice porridge in the last minute.", "Ihalo sa mainit na tinola o lugaw sa huling minuto.", "Isagol sa init nga tinola o lugaw sa kataposang minuto."],
         ["Eat it warm.", "Kainin nang mainit-init.", "Kan-a samtang init-init."]]]],
     studies: [["review", 2024, "Tshering et al., Phytotherapy Research", "10.1002/ptr.8223",
       ["Eight trials, 498 people with osteoarthritis. Creams with capsaicin, the hot part of chili, or a placebo.", "Walong trial, 498 taong may osteoarthritis. Cream na may capsaicin, ang maanghang sa sili, o placebo.", "Walo ka trial, 498 ka tawo nga may osteoarthritis. Cream nga may capsaicin, ang halang sa sili, o placebo."],
@@ -190,7 +190,7 @@ plants.push(
     safety: ["Never use it on broken skin, on the face or on children. If it burns too much, wipe it off with oil, then wash with soap and water.", "Huwag gamitin sa may sugat, sa mukha o sa bata. Kung sobrang mahapdi, punasan ng langis, saka hugasan ng sabon at tubig.", "Ayaw gamita sa samad, sa nawong o sa bata. Kon hapdos kaayo, trapohi og lana, dayon hugasi og sabon ug tubig."],
   },
   {
-    id: "damong", name: "Damong-maria", latin: "Artemisia vulgaris", also: "mugwort, hilbas, artamisa, erbaka", extra: true, tier: "none", topics: ["cough"],
+    id: "damong", name: ["Mugwort", "Damong-maria", "Damong-maria"], latin: "Artemisia vulgaris", also: "mugwort, hilbas, artamisa, erbaka", extra: true, tier: "none", topics: ["cough"],
     about: ["A tall herb with deeply cut leaves that are green on top and silvery-white below. It has a strong smell when crushed.", "Mataas na halaman na malalim ang hiwa ng dahon, berde sa ibabaw at maputi sa ilalim. Matapang ang amoy kapag dinurog.", "Taas nga tanom nga lawom og hiwa ang dahon, lunhaw sa ibabaw ug puti-puti sa ilawom. Kusog ang baho kon dugmokon."],
     use: ["The leaves are boiled for cough. Women have also used it to bring on a period.", "Pinakukuluan ang dahon para sa ubo. Ginamit din ito ng kababaihan para magkaregla.", "Pabukalan ang dahon para sa ubo. Gigamit pod kini sa kababayen-an aron magregla."],
     how: [
@@ -203,7 +203,7 @@ plants.push(
     safety: ["Do not take it when pregnant or trying to be. A late period is a reason for a pregnancy test and a clinic visit. Its pollen is a known cause of allergy, so stop at any itching, swelling or wheezing.", "Huwag uminom nito kapag buntis o nagbabalak. Kapag nahuli ang regla, mag-pregnancy test at magpunta sa klinika. Kilalang sanhi ng allergy ang pollen nito, kaya itigil kung nangati, namaga o humuni ang paghinga.", "Ayaw pag-inom niini kon mabdos o nagplano. Kon malangan ang regla, pag-pregnancy test ug adto sa klinika. Ilado nga hinungdan sa allergy ang pollen niini, busa hunonga kon mokatol, mohubag o moagulhot ang ginhawa."],
   },
   {
-    id: "abukado", name: "Abukado", latin: "Persea americana", also: "avocado, alligator pear", extra: true, tier: "none", topics: ["stomach", "urine", "skin"],
+    id: "abukado", name: ["Avocado", "Abukado", "Abukado"], latin: "Persea americana", also: "avocado, alligator pear", extra: true, tier: "none", topics: ["stomach", "urine", "skin"],
     about: ["A leafy tree with long, smooth, dark green leaves and large green or purple fruit with creamy flesh around one big seed.", "Madahong puno na mahaba, makinis at maitim na berde ang dahon at malaki ang berde o lilang bungang malinamnam ang laman at may isang malaking buto.", "Dahonon nga kahoy nga taas, hamis ug itom-lunhaw ang dahon ug dako ang lunhaw o lila nga bunga nga krema ang unod ug usa ka dakong liso."],
     use: ["The leaves are boiled as a tea for loose bowels and to pass more urine. The ripe flesh is spread on sunburned skin.", "Pinakukuluan ang dahon bilang tsaa para sa pagtatae at para makaihi. Ipinapahid ang hinog na laman sa balat na nasunog sa araw.", "Pabukalan ang dahon isip tsa para sa kalibanga ug aron makaihi. Ipahid ang hinog nga unod sa panit nga nasunog sa adlaw."],
     how: [
@@ -218,7 +218,7 @@ plants.push(
     safety: ["Loose bowels with blood, fever, or signs of dehydration needs a doctor. The leaves are said to bring on a period, so avoid the tea when pregnant.", "Kailangan ng doktor ang pagtatae na may dugo, lagnat o senyales ng pagkatuyo. Sinasabing nagpaparegla ang dahon, kaya iwasan ang tsaa kapag buntis.", "Kinahanglan og doktor ang kalibanga nga may dugo, hilanat o timailhan sa kahubsan sa tubig. Giingong makapa-regla ang dahon, busa likayi ang tsa kon mabdos."],
   },
   {
-    id: "duhat", name: "Duhat", latin: "Syzygium cumini", also: "lomboy, longboy, Java plum, jambolan", extra: true, tier: "trial", topics: ["cough", "stomach", "mouth", "sugar"],
+    id: "duhat", name: ["Java plum", "Duhat", "Duhat"], latin: "Syzygium cumini", also: "lomboy, longboy, Java plum, jambolan", extra: true, tier: "trial", topics: ["cough", "stomach", "mouth", "sugar"],
     about: ["A large tree with smooth leathery leaves and clusters of oval fruit that turn nearly black. The fruit stains the tongue purple.", "Malaking puno na makinis at makunat ang dahon at kumpol-kumpol ang biluhabang bunga na halos itim kapag hinog. Nakakalila ito ng dila.", "Dako nga kahoy nga hamis ug kunot-kunot ang dahon ug pungpong ang taas-taas nga bunga nga halos itom kon hinog. Makalila kini sa dila."],
     use: ["The bark is boiled for sore throat, sore gums and loose bowels. The fruit and seeds are popular for blood sugar.", "Pinakukuluan ang balat ng puno para sa masakit na lalamunan, gilagid at pagtatae. Kilala ang bunga at buto para sa asukal sa dugo.", "Pabukalan ang panit sa kahoy para sa sakit nga tutunlan, lagos ug kalibanga. Ilado ang bunga ug liso para sa asukal sa dugo."],
     how: [
@@ -230,14 +230,14 @@ plants.push(
         ["Clean and chop the bark and boil it in water.", "Linisin at tadtarin ang balat ng puno at pakuluan sa tubig.", "Limpyohi ug tadtara ang panit sa kahoy ug pabukali sa tubig."], STRAINED,
         ["The people surveyed drink the liquid. The survey gives no amount.", "Iniinom ito ng mga sinurbey. Walang dami na nakasulat.", "Imnon kini sa mga gisurbey. Walay gidaghanon nga nasulat."]]]],
     studies: [["trial", 2006, "Teixeira et al., Journal of Clinical Pharmacy and Therapeutics", "10.1111/j.1365-2710.2006.00700.x",
-      ["27 people with type 2 diabetes. Duhat leaf tea, a diabetes tablet or a placebo for 28 days.", "27 taong may type 2 diabetes. Tsaa ng dahon ng duhat, tableta sa diyabetis o placebo nang 28 araw.", "27 ka tawo nga may type 2 diabetes. Tsa sa dahon sa duhat, tableta sa diabetes o placebo sulod sa 28 ka adlaw."],
+      ["27 people with type 2 diabetes. Java plum leaf tea, a diabetes tablet or a placebo for 28 days.", "27 taong may type 2 diabetes. Tsaa ng dahon ng duhat, tableta sa diyabetis o placebo nang 28 araw.", "27 ka tawo nga may type 2 diabetes. Tsa sa dahon sa duhat, tableta sa diabetes o placebo sulod sa 28 ka adlaw."],
       ["Blood sugar did not change with the tea. It fell with the tablet.", "Hindi nagbago ang asukal sa dugo sa tsaa. Bumaba ito sa tableta.", "Wala mausab ang asukal sa dugo sa tsa. Mius-os kini sa tableta."],
       ["A small trial of the leaves, not the fruit or seeds.", "Maliit na trial ng dahon, hindi ng bunga o buto.", "Gamay nga trial sa dahon, dili sa bunga o liso."]]],
-    safety: ["Do not swap diabetes medicine for duhat. The leaf tea did not lower sugar when it was tested.", "Huwag ipalit ang duhat sa gamot sa diyabetis. Hindi nagpababa ng asukal ang tsaa ng dahon nang subukin.", "Ayaw ipuli ang duhat sa tambal sa diabetes. Wala makapaubos sa asukal ang tsa sa dahon sa dihang gisulayan."],
+    safety: ["Do not swap diabetes medicine for Java plum. The leaf tea did not lower sugar when it was tested.", "Huwag ipalit ang duhat sa gamot sa diyabetis. Hindi nagpababa ng asukal ang tsaa ng dahon nang subukin.", "Ayaw ipuli ang duhat sa tambal sa diabetes. Wala makapaubos sa asukal ang tsa sa dahon sa dihang gisulayan."],
     safetyId: "10.1111/j.1365-2710.2006.00700.x",
   },
   {
-    id: "mais", name: "Buhok ng mais", latin: "Zea mays", also: "corn silk, corn hair, mais", extra: true, tier: "review", topics: ["urine", "heart"],
+    id: "mais", name: ["Corn silk", "Buhok ng mais", "Buhok ng mais"], latin: "Zea mays", also: "corn silk, corn hair, mais", extra: true, tier: "review", topics: ["urine", "heart"],
     about: ["The soft, pale threads at the tip of an ear of corn, under the husk. Fresh silk is light green to yellow, and it browns as it dries.", "Ang malambot at maputlang hibla sa dulo ng mais, sa ilalim ng balat. Maputlang berde hanggang dilaw kapag sariwa, at nagiging kayumanggi kapag natuyo.", "Ang humok ug luspad nga lanot sa tumoy sa mais, ilawom sa panit. Luspad nga lunhaw ngadto sa dalag kon presko, ug moitom-itom kon mauga."],
     use: ["Instead of throwing the silk away, families boil it into a mild tea to pass more urine. Some drink the water left from boiling corn.", "Sa halip na itapon, pinakukuluan ng mga pamilya ang buhok ng mais bilang banayad na tsaa para makaihi. May umiinom din ng pinaglagaan ng mais.", "Imbes ilabay, pabukalan sa mga pamilya ang buhok sa mais isip hinay nga tsa aron makaihi. May moinom pod sa tubig nga gilutoan sa mais."],
     how: [[["Difficult urination", "Hirap na pag-ihi", "Lisod nga pagpangihi"], "drink", "launion", [
@@ -251,7 +251,7 @@ plants.push(
     safety: ["Burning, fever, back pain or blood in the urine may be an infection that needs antibiotics. Ask first if you take medicine for blood pressure or diabetes, or water pills.", "Maaaring impeksiyong kailangan ng antibiotic ang mahapding pag-ihi, lagnat, sakit sa likod o dugo sa ihi. Magtanong muna kung umiinom ng gamot sa altapresyon o diyabetis, o pampaihi.", "Ang hapdos nga pagpangihi, hilanat, sakit sa likod o dugo sa ihi mahimong impeksiyon nga kinahanglan og antibiotic. Pangutana una kon nag-inom og tambal sa alta-presyon o diabetes, o pampaihi."],
   },
   {
-    id: "sibuyas", name: "Sibuyas", latin: "Allium cepa", also: "onion, red onion, bombay", extra: true, tier: "none", topics: ["cough"],
+    id: "sibuyas", name: ["Onion", "Sibuyas", "Sibuyas"], latin: "Allium cepa", also: "onion, red onion, bombay", extra: true, tier: "none", topics: ["cough"],
     about: ["A layered bulb with papery red, white or yellow skin and hollow green leaves. Cutting it makes the eyes water.", "Patong-patong na ulo na may manipis na pula, puti o dilaw na balat at hungkag na berdeng dahon. Nakakaluha kapag hiniwa.", "Sapaw-sapaw nga ulo nga may nipis nga pula, puti o dalag nga panit ug hungaw nga lunhaw nga dahon. Makapahilak kon hiwaon."],
     use: ["Onion is mostly food here. Some families eat it with salt or vinegar for a cold or sore throat.", "Pagkain ang pangunahing gamit nito rito. May mga pamilyang kumakain nito na may asin o suka para sa sipon o masakit na lalamunan.", "Pagkaon ang kasagarang gamit niini dinhi. May mga pamilya nga mokaon niini nga may asin o suka para sa sip-on o sakit nga tutunlan."],
     how: [[["Colds and sore throat", "Sipon at masakit na lalamunan", "Sip-on ug sakit nga tutunlan"], "eat", "sibuyas", [
@@ -313,8 +313,8 @@ remedies.push(
   },
   {
     id: "ventosa", group: "body", topics: ["pain"], tier: "review",
-    name: ["Ventosa (cupping)", "Ventosa", "Ventosa"], also: ["For back pain, pilay and body aches", "Para sa sakit sa likod, pilay at pananakit ng katawan", "Para sa sakit sa likod, piang ug kasakit sa lawas"],
-    use: ["Glass cups are placed on the back so that suction lifts the skin. Hilot practitioners use it for aches and for what people call lamig.", "Inilalagay ang mga basong salamin sa likod para higupin ang balat. Ginagamit ito ng mga manghihilot sa pananakit at sa tinatawag na lamig.", "Ibutang ang mga baso nga bildo sa likod aron suyopon ang panit. Gigamit kini sa mga manghihilot sa kasakit ug sa gitawag nga lamig."],
+    name: ["Cupping", "Ventosa", "Ventosa"], also: ["Ventosa, for back pain, sprains and body aches", "Para sa sakit sa likod, pilay at pananakit ng katawan", "Para sa sakit sa likod, piang ug kasakit sa lawas"],
+    use: ["Glass cups are placed on the back so that suction lifts the skin. Traditional massage healers use it for aches and muscle knots.", "Inilalagay ang mga basong salamin sa likod para higupin ang balat. Ginagamit ito ng mga manghihilot sa pananakit at sa tinatawag na lamig.", "Ibutang ang mga baso nga bildo sa likod aron suyopon ang panit. Gigamit kini sa mga manghihilot sa kasakit ug sa gitawag nga lamig."],
     how: [[["How it is traditionally done", "Paano ito nakaugaliang gawin", "Giunsa kini naandang himoon"], "skin", "home", [
       ["A trained person oils the back. This is not something to do on yourself.", "Nilalangisan ng sanay na tao ang likod. Hindi ito dapat gawin sa sarili.", "Lanahan sa hanas nga tawo ang likod. Dili kini angay buhaton sa kaugalingon."],
       ["A small flame uses up the air inside a cup, or a hand pump does the same without fire.", "Inuubos ng maliit na apoy ang hangin sa loob ng baso, o bomba ang ginagamit nang walang apoy.", "Huroton sa gamay nga kalayo ang hangin sa sulod sa baso, o bomba ang gamiton nga walay kalayo."],
@@ -329,7 +329,7 @@ remedies.push(
   },
   {
     id: "tawas", group: "care", topics: ["skin"], tier: "none",
-    name: ["Tawas (alum)", "Tawas", "Tawas"], also: ["For underarm odor and sweaty feet", "Para sa amoy ng kilikili at pawising paa", "Para sa baho sa ilok ug singoton nga tiil"],
+    name: ["Alum", "Tawas", "Tawas"], also: ["Tawas, for underarm odor and sweaty feet", "Para sa amoy ng kilikili at pawising paa", "Para sa baho sa ilok ug singoton nga tiil"],
     use: ["This clear mineral tightens skin and slows the germs that cause odor. It is sold as a crystal or powder. In the provinces it is also used in healing rituals.", "Pinasisikip ng malinaw na mineral na ito ang balat at pinababagal ang mikrobyong nagpapabaho. Ibinebenta ito bilang kristal o pulbos. Sa probinsiya, ginagamit din ito sa ritwal ng panggagamot.", "Kini nga tin-aw nga mineral mopahugot sa panit ug mopahinay sa kagaw nga hinungdan sa baho. Gibaligya kini isip kristal o pulbos. Sa probinsiya, gigamit pod kini sa ritwal sa pagpanambal."],
     how: [[["Underarm odor, sweaty feet", "Amoy ng kilikili, pawising paa", "Baho sa ilok, singoton nga tiil"], "skin", "tawas", [
       ["Wash with soap and dry the skin.", "Maghugas ng sabon at patuyuin ang balat.", "Paghugas og sabon ug paugaa ang panit."],
@@ -340,7 +340,7 @@ remedies.push(
   },
   {
     id: "gugo", group: "care", topics: ["skin"], tier: "none",
-    name: ["Gugo bark shampoo", "Gugo na pang-shampoo", "Gugo nga pang-shampoo"], also: ["For dandruff and an itchy scalp", "Para sa balakubak at makating anit", "Para sa kaspa ug katol nga anit"],
+    name: ["Vine bark shampoo", "Gugo na pang-shampoo", "Gugo nga pang-shampoo"], also: ["Gugo, for dandruff and an itchy scalp", "Para sa balakubak at makating anit", "Para sa kaspa ug katol nga anit"],
     use: ["The bark of the gugo vine foams in water like soap. It was the Filipino shampoo long before bottles, and it is still sold in markets.", "Bumubula sa tubig na parang sabon ang balat ng baging na gugo. Ito ang shampoo ng mga Pilipino bago pa ang de-bote, at ibinebenta pa rin sa palengke.", "Mobula sa tubig nga morag sabon ang panit sa bagon nga gugo. Mao kini ang shampoo sa mga Pilipino sa wala pa ang de-botelya, ug gibaligya gihapon sa merkado."],
     how: [[["Dandruff", "Balakubak", "Kaspa"], "wash", "gugo", [
       ["Soak a strip of pounded bark in a basin of cool water.", "Ibabad ang piraso ng dinikdik na balat sa palangganang may malamig na tubig.", "Ihumol ang usa ka gilis sa dinukdok nga panit sa palanggana nga may bugnaw nga tubig."],
@@ -351,11 +351,11 @@ remedies.push(
   },
   {
     id: "suyod", group: "care", topics: ["skin"], tier: "none",
-    name: ["Suyod (fine comb for lice)", "Suyod sa kuto", "Sudlay nga pino (suyod) sa kuto"], also: ["Wet combing, no chemicals", "Basang pagsusuyod, walang kemikal", "Basa nga pagsudlay, walay kemikal"],
-    use: ["Generations of Filipino children have sat still for the suyod. Combing wet hair with conditioner catches lice and eggs without any poison.", "Maraming henerasyon ng batang Pilipino ang naupo para masuyod. Nahuhuli ng pagsusuyod sa basang buhok na may conditioner ang kuto at lisa nang walang lason.", "Daghang henerasyon sa mga bata nga Pilipino ang milingkod aron masudlay. Ang pagsudlay sa basa nga buhok nga may conditioner makakuha sa kuto ug lusa nga walay hilo."],
+    name: ["Fine comb for lice", "Suyod sa kuto", "Sudlay nga pino (suyod) sa kuto"], also: ["Suyod. Wet combing, no chemicals", "Basang pagsusuyod, walang kemikal", "Basa nga pagsudlay, walay kemikal"],
+    use: ["Generations of Filipino children have sat still for the fine comb. Combing wet hair with conditioner catches lice and eggs without any poison.", "Maraming henerasyon ng batang Pilipino ang naupo para masuyod. Nahuhuli ng pagsusuyod sa basang buhok na may conditioner ang kuto at lisa nang walang lason.", "Daghang henerasyon sa mga bata nga Pilipino ang milingkod aron masudlay. Ang pagsudlay sa basa nga buhok nga may conditioner makakuha sa kuto ug lusa nga walay hilo."],
     how: [[["Head lice and nits", "Kuto at lisa", "Kuto ug lusa"], "wash", "lice", [
       ["Wash the hair with ordinary shampoo and put on lots of conditioner.", "Hugasan ang buhok ng karaniwang shampoo at lagyan ng maraming conditioner.", "Hugasi ang buhok og naandang shampoo ug butangi og daghang conditioner."],
-      ["Comb the whole head with the suyod from the roots to the tips. Wipe the comb after each stroke.", "Suyurin ang buong ulo mula ugat hanggang dulo. Punasan ang suyod sa bawat hagod.", "Sudlaya ang tibuok ulo gikan sa gamot hangtod sa tumoy. Trapohi ang suyod kada haplos."],
+      ["Comb the whole head with the fine comb from the roots to the tips. Wipe the comb after each stroke.", "Suyurin ang buong ulo mula ugat hanggang dulo. Punasan ang suyod sa bawat hagod.", "Sudlaya ang tibuok ulo gikan sa gamot hangtod sa tumoy. Trapohi ang suyod kada haplos."],
       ["Do the whole head a second time. Short hair takes about 10 minutes, long or curly hair 20 to 30.", "Ulitin sa buong ulo. Mga 10 minuto sa maikling buhok, 20 hanggang 30 sa mahaba o kulot.", "Balika sa tibuok ulo. Mga 10 minutos sa mubo nga buhok, 20 ngadto sa 30 sa taas o kulot."],
       ["Repeat on days 5, 9 and 13, and check again on day 17. Check everyone at home on the same day.", "Ulitin sa ika-5, ika-9 at ika-13 araw, at tingnan muli sa ika-17. Suriin ang lahat sa bahay sa parehong araw.", "Balika sa ika-5, ika-9 ug ika-13 nga adlaw, ug tan-awa pag-usab sa ika-17. Susiha ang tanan sa balay sa samang adlaw."]]]],
     studies: [],
@@ -396,7 +396,7 @@ remedies.push(
     how: [[["Hiccups", "Sinok", "Sid-ok"], "drink", "hiccups", [
       ["Sip ice-cold water slowly.", "Humigop nang dahan-dahan ng napakalamig na tubig.", "Higop og hinay sa bugnaw kaayo nga tubig."],
       ["Or hold your breath for a short time.", "O pigilin ang hininga nang sandali.", "O pugngi ang ginhawa kadiyot."],
-      ["Or swallow a little sugar, bite a slice of lemon or kalamansi, or taste some vinegar.", "O lumunok ng kaunting asukal, kumagat ng hiwa ng lemon o kalamansi, o tumikim ng suka.", "O tunol og gamayng asukal, mopaak og hiwa sa lemon o kalamansi, o motilaw og suka."],
+      ["Or swallow a little sugar, bite a slice of lemon or calamondin, or taste some vinegar.", "O lumunok ng kaunting asukal, kumagat ng hiwa ng lemon o kalamansi, o tumikim ng suka.", "O tunol og gamayng asukal, mopaak og hiwa sa lemon o kalamansi, o motilaw og suka."],
       ["Or pull your knees up to your chest and lean forward.", "O iangat ang tuhod sa dibdib at yumuko.", "O ialsa ang tuhod sa dughan ug duko."]]]],
     studies: [],
     safety: ["Hiccups in a baby are normal and need none of this. Hiccups that last more than 48 hours, or come with chest pain, weakness or trouble speaking, need a doctor.", "Normal ang sinok ng sanggol at hindi kailangan ng alinman dito. Kailangan ng doktor ang sinok na lampas 48 oras, o may kasamang sakit ng dibdib, panghihina o hirap magsalita.", "Normal ang sid-ok sa masuso ug wala kinahanglana ang bisan asa niini. Kinahanglan og doktor ang sid-ok nga lapas sa 48 ka oras, o may kauban nga sakit sa dughan, kaluya o lisod nga pagsulti."],

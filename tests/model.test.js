@@ -16,12 +16,12 @@ const fill = (s, id, v) => Object.assign(s.visit[id], { s: "yes", v });
 test("Plants match by local, Latin and other names, never by guessing from symptoms", () => {
   for (const p of plants) {
     assert.equal(m.findPlants(p.latin)[0], p);
-    assert.equal(m.findPlants(p.name.toUpperCase())[0], p);
+    for (const [l, name] of p.name.entries()) assert.equal(m.findPlants(name.toUpperCase(), "", undefined, l)[0], p, name);
     assert.ok(p.studies.every((x) => x[3] === undefined || /^(10\.|pmid:)/.test(x[3])), p.id);
     for (const x of p.studies) assert.equal(new Set(x.slice(4).map((t) => t.length)).size, 1, p.id);
   }
-  assert.equal(m.findPlants("garlic")[0].name, "Bawang");
-  assert.equal(m.findPlants("tsaang gubat")[0].name, "Tsaang-gubat");
+  assert.equal(m.findPlants("bawang")[0].name[0], "Garlic");
+  assert.equal(m.findPlants("tsaang gubat")[0].name[1], "Tsaang-gubat");
   assert.equal(m.findPlants("cough").length, 0); // topics are an explicit filter
   assert.ok(m.findPlants("", "cough").length);
 });

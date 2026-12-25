@@ -623,3 +623,17 @@ body { background: none; }
 .gallery.g3, .gallery.g2, .gallery.g1 { grid-template-rows: auto; } .gallery.g4 { grid-template: auto auto / repeat(3, 1fr); } .gallery.g4 button:first-child { grid-row: auto; grid-column: 1 / -1; aspect-ratio: 4 / 3; }
 .made img { padding: 4%; }
 .gallery.g2 { grid-template: auto / 1.5fr 1fr; } .gallery.g2 button:first-child { grid-row: auto; aspect-ratio: 6 / 5; } .gallery.g2 button:nth-child(2) { grid-row: auto; aspect-ratio: auto; }
+
+/* ---- Footer plates. White paper inverts to black, which screen blending drops, so only the plant glows on the green. */
+.foot { position: relative; isolation: isolate; } .foot-in { position: relative; }
+.foot-art { position: absolute; z-index: -1; inset: 0; overflow: hidden; pointer-events: none; mix-blend-mode: screen; opacity: .3; }
+.foot-art img { position: absolute; bottom: calc(var(--nav) - 14px); width: auto; min-width: 90px; filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+.foot-art img:nth-child(1) { right: 18px; height: 150px; rotate: 6deg; } .foot-art img:nth-child(2) { right: 122px; height: 130px; rotate: -8deg; } .foot-art img:nth-child(n + 3) { display: none; }
+@media (min-width: 960px) { .foot-art img { bottom: -24px; } .foot-art img:nth-child(-n + 2) { display: none; } }
+@media (min-width: 1020px) { .foot-art { opacity: .7; } .foot-art img:nth-child(3) { display: block; right: calc(50% - 330px); height: 180px; rotate: 6deg; } }
+@media (min-width: 1400px) { /* only in the margins and between the text and the links */
+  .foot-art img:nth-child(1) { display: block; right: -40px; height: 260px; } .foot-art img:nth-child(4) { display: block; left: -50px; height: 260px; rotate: 12deg; }
+}
+@media (min-width: 1760px) {
+  .foot-art img:nth-child(2) { display: block; right: 210px; height: 210px; } .foot-art img:nth-child(5) { display: block; left: 150px; height: 190px; rotate: -10deg; }
+}
