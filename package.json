@@ -1,0 +1,14 @@
+{
+  "name": "dahon",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "python build.py",
+    "start": "python build.py --open",
+    "test": "node --test tests/model.test.js",
+    "e2e": "python tests/test_app.py"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1"
+  }
+}
