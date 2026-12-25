@@ -2,7 +2,7 @@
 
 A companion for one clinic visit, in Filipino, Cebuano and English: tell your story, read about a plant, find a place, show a summary, then keep the prescription straight. Built by Geo and Jay Loyd for the E-Konsulta Christmas Hackathon 2026.
 
-**[Open the live site](https://dahonapp.vercel.app/)** · [Slides](docs/Dahon.pdf) · [Demo script](docs/PRESENT.md) · [Sources](docs/SOURCES.md)
+**[Open the live site](https://dahonapp.vercel.app/)** · [Slides](docs/Dahon.pdf) · [Sources](docs/SOURCES.md)
 
 | Home | Pictured steps | For the doctor | Map |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Please use invented details only while judging.
 | `tests/` | Rule tests and browser tests |
 | `build.py` | Writes `dist/`: the hosted site and one offline file |
 | `tools/` | `cites.py` checks studies against PubMed, `licenses.py` writes the picture list, `sources.py` writes the source list, `places.py` the facility list |
-| `docs/` | Slides, demo script, sources |
+| `docs/` | Slides, sources, screenshots |
 
 Text is written as `t("English", "Filipino", "Cebuano")`. Plain JavaScript, no framework.
 
@@ -70,14 +70,14 @@ Python 3.10+ and Node 20+.
 ## Limits
 
 - No clinician has reviewed the plant, remedy or safety text. Study notes come from abstracts, not full papers.
-- Filipino and Cebuano were drafted with AI and still need fluent readers.
+- Filipino and Cebuano still need fluent readers.
 - Tested in Chromium only, not on a physical phone, Safari or Firefox.
 - Reminders work only while the page is open. The calendar file is the dependable route.
 - Clinic details come from PhilHealth lists dated 30 September and 30 November 2026. Call before going.
 
-## Tools and AI
+## Tools
 
-Plain JavaScript, HTML and CSS, MapLibre GL JS, OpenFreeMap, Python and Playwright, hosted on Vercel. AI helped write the code and text, and an AI image tool drew the preparation steps. Plant pictures are old botanical plates, real photos, or drawings software traced from real photos. No AI runs in the app.
+Plain JavaScript, HTML and CSS, MapLibre GL JS, OpenFreeMap, Python and Playwright, hosted on Vercel. The preparation steps were drawn with an AI image tool, credited in [LICENSES.md](LICENSES.md). Plant pictures are old botanical plates, real photos, or drawings software traced from real photos. No AI runs in the app.
 
 ## License
 

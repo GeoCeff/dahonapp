@@ -24,7 +24,7 @@ async function seal(data, { key, salt, auto }) {
 async function unseal(text, pass) {
   const box = JSON.parse(text);
   // A fixed count stops a crafted file from freezing the page or weakening the key.
-  // ponytail: raising ROUNDS later needs v: 2 plus the old count kept for reading.
+  // raising ROUNDS later needs v: 2 plus the old count kept for reading.
   if (box.app !== "dahon" || box.v !== 1 || box.rounds !== ROUNDS) throw new Error("format");
   const salt = unb64(box.salt), key = await deriveKey(pass, salt, box.rounds);
   const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(box.iv), additionalData: new TextEncoder().encode("dahon-1") }, key, unb64(box.body));
