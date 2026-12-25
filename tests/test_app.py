@@ -331,6 +331,9 @@ def maps(b):
 SCREENS = ["go:home", "go:gate:visit", "mika", "go:visit", "go:step:0", "go:step:3", "go:step:8", "go:plants", "go:plant:bawang", "go:plant:oresol", "go:evidence", "go:summary", "go:doctor", "go:rx", "mikaRx", "go:rx:list", "go:rx:log", "go:rxview:mika-a", "go:rxview:mika-b", "go:sched:mika-a", "rxNew", "go:more", "go:map"]
 def screens(b, width, zoom=False):
     a = App(b, width=width, height=800, reduced_motion="reduce"); p = a.p; bad = {}
+    for n in (0, 1, 2):  # a fresh Home, because the shelf goes away once a visit starts
+        a.speak(n); p.wait_for_timeout(500); tops = a.js("[...document.querySelectorAll('.shelf .plate')].map(e=>Math.round(e.getBoundingClientRect().top))")
+        assert len(tops) == 12 and len(set(tops)) == 1, ("home shelf pictures are not level", n, tops)
     def look(label):
         try: a.look(label)
         except AssertionError as e: bad.setdefault(str(e)[-420:], label)
