@@ -159,6 +159,17 @@ def backdrop(b):
 def plants(b):
     a = App(b); p = a.p
     a.do("go:plants"); assert p.locator("#plants .grid > *").count() == 34 and p.locator("#plants img").count() == 68
+    assert a.js("symptoms.length === 30 && new Set(symptoms.map(s=>s.source)).size === 30 && symptoms.every(s=>[s.name,s.warning,s.care].every(x=>x.length===3 && x.every(Boolean)) && Object.keys(s.references).every(id=>id==='basil'||plants.some(p=>p.id===id)))")
+    for lang in (0, 2, 1):
+        a.speak(lang)
+        for key in a.js("symptoms.map(s=>s.source)"):
+            p.locator("#symptom").select_option(key)
+            assert "911" in p.locator("#symptom-result").inner_text()
+            assert a.js("document.documentElement.scrollWidth <= innerWidth")
+        p.locator("#symptom").select_option("conditions/dengue")
+        assert not p.locator('#symptom-result [data-do^="go:plant"]').count()
+        assert "ibuprofen" in p.locator("#symptom-result").inner_text()
+    p.locator("#symptom").select_option("")
     a.tap("shelf:home"); assert p.locator("#plants .grid > *").count() == 30; a.tap("shelf:plants")
     p.locator("#q").fill("ubo"); assert p.locator("#plants .grid > *").count() == 0
     p.locator("#q").fill("Vitex"); assert p.locator("#plants .grid > *").count() == 1
@@ -166,8 +177,8 @@ def plants(b):
     p.locator("#topic").select_option("cough"); a.wait("ui.topic"); assert 0 < p.locator("#plants .grid > *").count() < 34
     p.locator("#topic").select_option("fever"); a.do("go:plant:tawatawa"); a.has("Kailangan ng doktor ang dengue"); assert "Wala ang halamang ito sa sampung" in p.locator("main").text_content()
     a.do("go:plant:lagundi"); assert "lagundi" not in p.url.lower(); a.speak(0)
-    for x in ("What it looks like", "Leaves", "Stem and branches", "What you need", "6 tablespoons", "2 cups", "How much and how often", "Alegado-Bagaoisan, D.-M.", "Possible side effects", "8524-1078", "Pregnant"): a.has(x)
-    assert p.locator(".how").first.locator("li img").count() == p.locator(".how").first.locator("li").count()
+    for x in ("What it looks like", "Leaves", "Stem and branches", "Herbal doses are withheld", "Alegado-Bagaoisan, D.-M.", "Possible side effects", "8524-1078", "Pregnant"): a.has(x)
+    assert not p.locator(".methods").count()
     a.tap("jump:safe"); a.wait("Math.abs(document.querySelector('#p-safe').getBoundingClientRect().top) < 200")
     p.locator("#p-study summary").click(); a.speak(2); assert not a.js("document.querySelector('#p-study').open"); a.speak(1)
     assert p.locator(".gallery img").count() == 6

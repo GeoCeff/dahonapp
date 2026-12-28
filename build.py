@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SRC, DIST = ROOT / "src", ROOT / "dist"
-JS = ["icons.js", "data.js", "remedies.js", "more.js", "look.js", "guide.js", "cites.js", "credits.js", "sound.js", "model.js", "vault.js", "capsule.js", "views.js", "map.js", "app.js"]
+JS = ["icons.js", "data.js", "remedies.js", "more.js", "look.js", "guide.js", "cites.js", "credits.js", "sound.js", "model.js", "vault.js", "capsule.js", "symptoms.js", "views.js", "map.js", "app.js"]
 MAP = "https://tiles.openfreemap.org"
 FONTS = [("Dahon Serif", "serif"), ("Dahon Sans", "sans")]
 

@@ -137,7 +137,7 @@ const FRESH = "dahon-fresh";
 const stored = () => { try { return localStorage.getItem(VAULT); } catch { return null; } };
 function forget() { // drop everything readable from memory
   S = blank(); picked = ""; undo = null; toastBox.innerHTML = ""; clearTimeout(toastTimer); clearTimeout(saveTimer);
-  Object.assign(ui, { item: null, form: null, sched: null, follow: null, me: null, date: "", errors: {}, remind: false, q: "", topic: "", map: { q: "", cat: "", area: "" }, hidden: false });
+  Object.assign(ui, { item: null, form: null, sched: null, follow: null, me: null, date: "", errors: {}, remind: false, q: "", topic: "", symptom: "", map: { q: "", cat: "", area: "" }, hidden: false });
   onConfirm = null; if (modal.open) modal.close(); modal.replaceChildren();
 }
 async function lock(message) {
@@ -422,6 +422,10 @@ document.addEventListener("input", ({ target: e }) => {
   else if (e.id === "mq") { ui.map.q = e.value; ui.map.n = 25; picked = ""; if (!wide() && $(".sheet").dataset.snap === "peek") snap("half"); paintPanel(); paintPins(); clearTimeout(seek); seek = setTimeout(() => { if (route.name === "map" && !picked && ui.map.q.trim().length > 2) fitPlaces(); }, 450); }
   else if (e.id === "area" || e.id === "start") afterMenu(() => act.area(e.value));
   else if (e.id === "city") afterMenu(() => act.area(ui.map.area.split("|")[0] + (e.value ? "|" + e.value : ""), "city"));
+  else if (e.id === "symptom") {
+    ui.symptom = e.value;
+    $("#symptom-result").innerHTML = put(symptomCard(e.value));
+  }
   else if (e.id === "topic") afterMenu(() => act.topic(e.value));
   else if (e.dataset.field) {
     const s = steps[+route.id], a = S.visit[s.id];

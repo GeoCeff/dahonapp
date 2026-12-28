@@ -2,13 +2,24 @@
 
 Checked 25 December 2026 PHT. **No clinician, pharmacist or lawyer has reviewed this content.** The plant and remedy lists are written by `tools/sources.py`.
 
+## Symptom guide · 28 December 2026
+
+The 30 topics follow the scope of a contributed research draft (v2, 27 December). The draft is not a medical authority. We wrote shorter summaries and translated them for this prototype. Fluent and clinical reviews remain open.
+
+Each record in `src/symptoms.js` carries its own [NHS](https://www.nhs.uk/) path. Use the linked article for context, including age limits. UK service numbers do not apply in the Philippines. Warning examples are selective, never a test for ruling out an emergency. See also [WHO dengue](https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue) and [WHO diarrhoeal disease](https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease).
+
+- A identifies human research. Check preparation, population and limitations in the study notes and [NCCIH ginger](https://www.nccih.nih.gov/health/ginger) or [garlic](https://www.nccih.nih.gov/health/garlic).
+- B identifies Philippine use in the [PITAHC directory](https://pitahc.gov.ph/herbs-directory/). A listing cannot establish effectiveness for an individual.
+- C records traditional context. Bawing (Ocimum basilicum) is a companion name in the cold entry only. Confirm the original community record before adding a standalone profile. No inference about benefit follows from inclusion.
+- Care steps are separate from plant references. Empty reference lists are deliberate. The selection is temporary UI state and never enters the visit record. External sources require internet.
+
 ## How evidence was handled
 
 - [PITAHC Directory of Herbs](https://pitahc.gov.ph/herbs-directory/) is the reason the first ten plants are here. The other 24 plants and the 30 home remedies come from field surveys, StuartXchange, health services and common household practice, named beside each method. It has ten short entries and gives no full citations, so it cannot show effect size, a safe preparation or fit for one person.
 - For each plant we searched PubMed, plus *Acta Medica Philippina* for four of them, and read **abstracts, not full papers**. A few were available only as titles and are described no further than that.
 - "Listed by PITAHC, original human study not found" means our search did not find one. It does not mean none exists.
 - `tools/cites.py` compares year and first author with PubMed for every study and stops if one is retracted. Four *Acta Medica Philippina* papers are not in PubMed and were checked against the journal or Crossref.
-- Preparation steps and amounts repeat the named source. Where a source gives no amount, the page says so. Kitchen tips marked "Our tip", and the lists of who should ask first, are written by us and need clinical review.
+- Home remedy steps and amounts repeat the named source. Where a source gives no amount, the page says so. Kitchen tips marked "Our tip", and the lists of who should ask first, are written by us and need clinical review.
 - The app does not check interactions or recommend a treatment.
 
 ## Plants

@@ -637,3 +637,8 @@ body { background: none; }
 @media (min-width: 1760px) {
   .foot-art img:nth-child(2) { display: block; right: 210px; height: 210px; } .foot-art img:nth-child(5) { display: block; left: 150px; height: 190px; rotate: -10deg; }
 }
+
+.symptom-guide { background: #edf6ef; color: #153d31; padding: 1rem; border-radius: 1rem; overflow-wrap: anywhere; }
+.symptom-guide select { width: 100%; min-width: 0; }
+.symptom-guide .link { max-width: 100%; text-align: start; }
+#symptom-result:empty { display: none; }
